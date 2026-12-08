@@ -1,0 +1,25 @@
+{
+  "source": "per_material_feasible.csv (s01, posterior mean I_ON, feasible rule) and model_discrepancy.csv",
+  "n_materials": 754,
+  "top30_ln_range": 0.7299283967614532,
+  "top30_ln_sd": 0.17123779150155463,
+  "top30_max_adjacent_gap": 0.23198437414564843,
+  "top30_median_adjacent_gap": 0.005455936851729959,
+  "top10_ln_range": 0.6216125757521365,
+  "n_feasible_P050": 731,
+  "feasible_ln_sd": 0.3925504112424324,
+  "adjacent_gaps_below_sigma_delta": {
+    "s08 bootstrap 90% CI, low": 28,
+    "net of all parameter spread (lower bound)": 28,
+    "net of code-to-code mass spread (primary)": 28,
+    "s08 total (Klinkert residual)": 29,
+    "s08 bootstrap 90% CI, high": 29
+  },
+  "sigma_delta": {
+    "s08 bootstrap 90% CI, low": 0.161,
+    "net of all parameter spread (lower bound)": 0.21,
+    "net of code-to-code mass spread (primary)": 0.224,
+    "s08 total (Klinkert residual)": 0.235,
+    "s08 bootstrap 90% CI, high": 0.307
+  }
+}

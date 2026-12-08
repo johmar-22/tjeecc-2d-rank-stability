@@ -1,0 +1,19 @@
+**Fig. 1** Analysis pipeline. Upper row: construction of the model inputs. C2DB and JARVIS-DFT entries are screened for stability, band gap, energy above hull, magnetism and band parabolicity; band gaps are calibrated against 129 G0W0 anchors; uncertainty scales are assigned to each input; all inputs feed an idealized ballistic n-type double-gate device model evaluated at a fixed off-current of 100 nA/µm, after 3 materials whose conduction mass is too light for their band gap are set aside. Lower row: the analysis applied to the device-model outputs, including the material-specific model error of Section 5.4 (full caption text: tables/fig1_caption.txt, written by s10)
+
+**Fig. 2** Band-gap calibration inputs for the 1085 screened materials. a Higher-level band gaps against the PBE gap: HSE06 for every material, G0W0 for the 129 anchors; the dashed line is 1:1. b Distribution of the per-material predictive standard deviation of the calibrated gap; the dashed line marks the calibration residual sigma = 0.263 eV
+
+**Fig. 3** Central on-current at I_OFF = 100 nA/µm against the calibrated band gap for the 751 materials of the primary set. Crosses: 21 materials whose ambipolar leakage keeps them above the off-current specification; open circles: the top 30 under the feasibility rule; open diamonds: the 3 materials set aside because their conduction mass is too light for their band gap (implied Kane energy above 40 eV), drawn for reference
+
+**Fig. 4** Total-order Sobol indices of the on-to-off ratio, median over the sampled materials, with the median bootstrap 95% confidence half-width as error bar. a Saturated regime (n = 20). b Gap-sensitive regime (n = 20). Solid bars: six independent inputs with uniform bounds; hatched bars: three inputs matching the Monte Carlo propagation, with one mass factor shared by the four masses
+
+**Fig. 5** a Pairwise dominance probability among the top 30 candidates under the feasibility rule, ordered by central rank (diagonal blank). b Normalized rank entropy of all materials of the primary set and of the top 30; the vertical lines mark the medians
+
+**Fig. 6** Propagated uncertainty against ballisticity B for six assumptions on the scattering prefactor A (log-normal SD, known common part and uncertain material-specific part); all assumptions coincide in the ballistic limit B = 1. a Median ±1σ spread of log10 I_ON. b Kendall τb against the reference ranking
+
+**Fig. 7** Rank-stability metrics of the top 30 under the feasibility rule against the material-specific model discrepancy σδ added to ln I_ON. The shaded band is the bootstrap 90% confidence interval of σδ from the full-band benchmark; the dotted line marks the net value 0.224 used in the text
+
+**Fig. S1** Rank stability of the top 30 against the effective-mass dispersion. a Kendall τb and b top-10 retention without and with the feasibility rule; the dotted line marks the empirical value. c Kendall τb when a fraction ρ of the mass error is common to all materials (order preserving) and the rest is material specific
+
+**Fig. S2** Rank stability of the top 30 under the valley-degeneracy variants: a Kendall τb, b top-10 retention, c pairs resolved at a dominance probability of 0.95. Filled square: the primary model
+
+**Fig. S3** Validation against published device simulations. a Ratio of model to published on-current for each reference device (gate length as in the primary source), with single-gate equations and g_v = 2 and with the primary model; the single-gate points of the 2 EMA rows use the rounded device conditions tabulated by Ni et al.. b Model against published subthreshold swing; references below the thermionic limit at 300 K (59.5 mV/dec) are excluded from the comparison

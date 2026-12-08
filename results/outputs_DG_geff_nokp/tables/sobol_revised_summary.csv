@@ -1,0 +1,46 @@
+regime,design,fom,param,ST_median,ST_conf_median,n_materials,influential
+gap-sensitive,consistent,feasible,Eg,1.0002700519171919,0.056393296671017376,20,True
+gap-sensitive,consistent,feasible,eps,0.0,0.0,20,False
+gap-sensitive,consistent,feasible,mass (shared),0.01790334913510592,0.011904870542132687,20,False
+gap-sensitive,consistent,on_off,Eg,0.9965656654080917,0.05760060958424247,20,True
+gap-sensitive,consistent,on_off,eps,4.0593563682896545e-05,7.2816180729098694e-06,20,False
+gap-sensitive,consistent,on_off,mass (shared),0.0031574823887893133,0.00035306774249668137,20,False
+gap-sensitive,submitted,feasible,Eg,1.0014273668892775,0.054995467284842094,20,True
+gap-sensitive,submitted,feasible,eps,0.0,0.0,20,False
+gap-sensitive,submitted,feasible,m_cond_e,0.006416402819237301,0.006815316812566349,20,False
+gap-sensitive,submitted,feasible,m_cond_h,0.0060155728684351106,0.006743709033037502,20,False
+gap-sensitive,submitted,feasible,m_dos_e,0.012298195778529485,0.00966923491933034,20,False
+gap-sensitive,submitted,feasible,m_dos_h,0.012233535613774677,0.009635648119489209,20,False
+gap-sensitive,submitted,on_off,Eg,0.9978682667194105,0.051664396772494556,20,True
+gap-sensitive,submitted,on_off,eps,3.545075904512644e-05,3.957625157917102e-06,20,False
+gap-sensitive,submitted,on_off,m_cond_e,0.0008531314744910001,9.396711071261901e-05,20,False
+gap-sensitive,submitted,on_off,m_cond_h,0.0001707811635875232,2.5519324930557643e-05,20,False
+gap-sensitive,submitted,on_off,m_dos_e,0.0011123040086661931,0.00013027301470109365,20,False
+gap-sensitive,submitted,on_off,m_dos_h,0.000689580692137819,9.070004046616141e-05,20,False
+saturated,consistent,I_ON,Eg,1.2664952626961172e-08,1.27609926177781e-09,17,False
+saturated,consistent,I_ON,eps,2.1956587805603762e-06,5.506132494831306e-07,17,False
+saturated,consistent,I_ON,mass (shared),0.9999923140939692,0.06120079152489438,17,True
+saturated,consistent,feasible,Eg,1.0009775171065494,0.08925521857747727,3,True
+saturated,consistent,feasible,eps,0.0,0.0,3,False
+saturated,consistent,feasible,mass (shared),0.016632556930773475,0.015301590939833739,3,False
+saturated,consistent,on_off,Eg,1.4519855430871853e-08,1.4089054014298926e-09,20,False
+saturated,consistent,on_off,eps,2.4713366187335386e-06,5.937534611400791e-07,20,False
+saturated,consistent,on_off,mass (shared),0.9997162714930476,0.06114196802862949,20,True
+saturated,submitted,I_ON,Eg,3.866885922368037e-09,3.337252820297603e-10,18,False
+saturated,submitted,I_ON,eps,1.98770943547662e-06,2.037772041688768e-07,18,False
+saturated,submitted,I_ON,m_cond_e,0.9433575722391129,0.05604642155542264,18,True
+saturated,submitted,I_ON,m_cond_h,0.0,0.0,18,False
+saturated,submitted,I_ON,m_dos_e,0.05656959874100001,0.0048124266688772295,18,True
+saturated,submitted,I_ON,m_dos_h,0.0,0.0,18,False
+saturated,submitted,feasible,Eg,1.0117981403925063,0.07534448767321972,2,True
+saturated,submitted,feasible,eps,0.0,0.0,2,False
+saturated,submitted,feasible,m_cond_e,0.021239023063574225,0.024119047644169122,2,False
+saturated,submitted,feasible,m_cond_h,0.03481305991888389,0.03442706857538699,2,False
+saturated,submitted,feasible,m_dos_e,0.04375554382852588,0.042856437842989856,2,False
+saturated,submitted,feasible,m_dos_h,0.0025549954027548538,0.0029567963959198622,2,False
+saturated,submitted,on_off,Eg,5.203967267848234e-09,4.923967407800624e-10,20,False
+saturated,submitted,on_off,eps,1.987709435476356e-06,2.037772041688296e-07,20,False
+saturated,submitted,on_off,m_cond_e,0.9402208381288913,0.05604642155542257,20,True
+saturated,submitted,on_off,m_cond_h,0.0,0.0,20,False
+saturated,submitted,on_off,m_dos_e,0.05656959874100012,0.004812426668877257,20,True
+saturated,submitted,on_off,m_dos_h,0.0,0.0,20,False

@@ -60,11 +60,12 @@ for col, c2 in (("j_avg_elec_mass", "cbm_m_dos_file"),
     c = pd.to_numeric(mt[c2], errors="coerce").dropna()
     log(f"  C2DB {c2}: median={c.median():.4g}  range=[{c.min():.4g}, {c.max():.4g}]")
 
-# Ground truth check on materials whose effective masses are textbook values.
-# Monolayer MoS2: m_e* ~ 0.45-0.48 m_0, m_h* ~ 0.55-0.65 m_0 (PBE).
+# Ground truth check against literature electron masses: Kormanyos et al., 2D Mater. 2, 022001
+# (2015), Table 3, (PBE, PBE) row of m_cb^(2), the lower spin-split conduction band at K;
+# BN from Bruzzone and Fiori, Appl. Phys. Lett. 99, 222108 (2011). Hole masses are not used.
 log("--- ground-truth spot check (literature m* in m_0) ---")
-LIT = {"MoS2": (0.47, 0.60), "WS2": (0.31, 0.42), "WSe2": (0.34, 0.44),
-       "MoSe2": (0.55, 0.64), "BN": (0.90, 1.10)}
+LIT = {"MoS2": (0.44, None), "WS2": (0.36, None), "WSe2": (0.40, None),
+       "MoSe2": (0.50, None), "BN": (0.97, None)}
 def ckey(f):
     rc = Composition(f).reduced_composition.get_el_amt_dict()
     return "-".join(f"{e}{int(round(n))}" for e, n in sorted(rc.items()))

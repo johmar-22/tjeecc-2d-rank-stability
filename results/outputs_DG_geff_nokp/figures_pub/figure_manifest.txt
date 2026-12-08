@@ -1,0 +1,8 @@
+Graphics program: Python 3.13.18, Matplotlib 3.10.0 (rev/figstyle.py r1.3.3, scripts/s14_publication_figures.py)
+Font: LiberationSans-Regular (sans-serif; Liberation Sans is metrically identical to Arial), embedded as TrueType (Type 42) in EPS and PDF; 8 pt lettering, 9 pt bold panel letters
+Widths: 84 mm (Fig3, Fig7) or 174 mm (others), drawn at final size; heights below 234 mm
+Formats: EPS (vector, for submission), PDF (vector, for LaTeX), PNG 1200 dpi (bitmap fallback)
+All lines, marker edges, hatching and frames >= 0.4 pt (JCE minimum 0.3 pt); no transparency
+Black-and-white test: greyscale previews in figures_pub/qa/*_greyscale.png
+Every figure passed check_artwork and check_overlaps (rev/figstyle.py) before it was written
+All figures redrawn on 2026-12-08 by the same code from the tables committed here; Fig1 and Fig2 replaced, the other figures unchanged. figure_provenance.csv lists the inputs of that redraw. Graphics program: Python 3.13.18, Matplotlib 3.10.0 (rev/figstyle.py r1.3.3, scripts/s14_publication_figures.py)

@@ -1,0 +1,115 @@
+{
+  "kT_meV": 25.85,
+  "E_P_max_eV": 40.0,
+  "counts": [
+    {
+      "set": "all 754",
+      "n": 754,
+      "barrier": 107,
+      "kp": 3,
+      "shallow": 319,
+      "kp_or_barrier": 108,
+      "unreliable_strict": 326
+    },
+    {
+      "set": "central top 30, feasible",
+      "n": 30,
+      "barrier": 4,
+      "kp": 3,
+      "shallow": 8,
+      "kp_or_barrier": 5,
+      "unreliable_strict": 9
+    },
+    {
+      "set": "central top 10, feasible",
+      "n": 10,
+      "barrier": 2,
+      "kp": 3,
+      "shallow": 4,
+      "kp_or_barrier": 3,
+      "unreliable_strict": 4
+    }
+  ],
+  "metrics": [
+    {
+      "subset": "all",
+      "n_materials": 754,
+      "kendall_tau": 0.7894667192701982,
+      "top10_retention_pct": 76.205,
+      "top20_retention_pct": 68.36,
+      "entropy_median_all": 0.7846113089996115,
+      "entropy_median_top30": 0.5573990231397892,
+      "mean_vs_lcb_overlap": 8,
+      "n_pairs": 435,
+      "tied_pct": 30.114942528735632,
+      "resolved_0.80_pct": 39.310344827586206,
+      "resolved_0.90_pct": 32.41379310344827,
+      "resolved_0.95_pct": 29.88505747126437,
+      "resolved_0.99_pct": 21.149425287356323,
+      "mc_se_at_0.95": 0.004873397172404482
+    },
+    {
+      "subset": "no_kp",
+      "n_materials": 751,
+      "kendall_tau": 0.7885358473142261,
+      "top10_retention_pct": 66.885,
+      "top20_retention_pct": 64.845,
+      "entropy_median_all": 0.785338614544291,
+      "entropy_median_top30": 0.5955789413640669,
+      "mean_vs_lcb_overlap": 6,
+      "n_pairs": 435,
+      "tied_pct": 37.47126436781609,
+      "resolved_0.80_pct": 31.724137931034484,
+      "resolved_0.90_pct": 24.367816091954023,
+      "resolved_0.95_pct": 22.298850574712645,
+      "resolved_0.99_pct": 15.172413793103448,
+      "mc_se_at_0.95": 0.004873397172404482
+    },
+    {
+      "subset": "no_kp_barrier",
+      "n_materials": 646,
+      "kendall_tau": 0.7872562198925859,
+      "top10_retention_pct": 67.845,
+      "top20_retention_pct": 67.5725,
+      "entropy_median_all": 0.7823841433713977,
+      "entropy_median_top30": 0.5915713332197594,
+      "mean_vs_lcb_overlap": 7,
+      "n_pairs": 435,
+      "tied_pct": 34.94252873563218,
+      "resolved_0.80_pct": 33.5632183908046,
+      "resolved_0.90_pct": 25.057471264367813,
+      "resolved_0.95_pct": 22.988505747126435,
+      "resolved_0.99_pct": 15.632183908045977,
+      "mc_se_at_0.95": 0.004873397172404482
+    },
+    {
+      "subset": "strict",
+      "n_materials": 428,
+      "kendall_tau": 0.7394906213337228,
+      "top10_retention_pct": 67.07,
+      "top20_retention_pct": 68.785,
+      "entropy_median_all": 0.8117275544738296,
+      "entropy_median_top30": 0.6170567498574817,
+      "mean_vs_lcb_overlap": 8,
+      "n_pairs": 435,
+      "tied_pct": 30.574712643678158,
+      "resolved_0.80_pct": 35.172413793103445,
+      "resolved_0.90_pct": 23.908045977011493,
+      "resolved_0.95_pct": 20.229885057471265,
+      "resolved_0.99_pct": 14.022988505747128,
+      "mc_se_at_0.95": 0.004873397172404482
+    }
+  ],
+  "top10_overlap_all_vs_no_kp": 7,
+  "kp_flagged": [
+    "Bi1-O4-P1",
+    "Br1-Tl1",
+    "Ga1-Te1"
+  ],
+  "flagged_top10": [
+    "Br1-Tl1",
+    "Ga1-Te1",
+    "Bi1-O4-P1"
+  ],
+  "basis": "two-band k.p (Kane 1957): 1/m* = 1 + E_P/E_g; E_g = minimum direct PBE gap (lower bound on the implied E_P); C2DB emass barrier_found and extremum_depth fields"
+}

@@ -1,0 +1,107 @@
+2026-12-03 10:02:24 | ==============================================================================
+2026-12-03 10:02:24 | s09_model_form  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff_nokp  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=kp
+2026-12-03 10:02:24 |   beta = 5                                   mean ln +0.004 sd 0.021 tau 0.987 top10 9/10 top30 29/30
+2026-12-03 10:02:24 |   beta = 20                                  mean ln -0.008 sd 0.042 tau 0.978 top10 8/10 top30 29/30
+2026-12-03 10:02:24 |   C_it = 0                                   mean ln +0.096 sd 0.025 tau 0.975 top10 9/10 top30 26/30
+2026-12-03 10:02:24 |   C_it = 2 uF/cm2                            mean ln -0.096 sd 0.023 tau 0.976 top10 10/10 top30 28/30
+2026-12-03 10:02:24 |   g_v = 2 (all, as submitted)                mean ln +0.025 sd 0.092 tau 0.893 top10 4/10 top30 8/30
+2026-12-03 10:02:24 |   g_v = 1 (all)                              mean ln +0.025 sd 0.070 tau 0.920 top10 6/10 top30 14/30
+2026-12-03 10:02:24 |   g_v = 4 (all)                              mean ln -0.024 sd 0.134 tau 0.888 top10 4/10 top30 8/30
+2026-12-03 10:02:25 |   gate = SG (submitted form)                 mean ln -0.753 sd 0.089 tau 0.905 top10 5/10 top30 8/30
+2026-12-03 10:02:25 |   eps_ch static (ionic included)             mean ln -0.108 sd 0.473 tau 0.814 top10 5/10 top30 18/30
+2026-12-03 10:02:25 |   eps_ch with constant sheet polarizability  mean ln +0.008 sd 0.043 tau 0.972 top10 9/10 top30 27/30
+2026-12-03 10:02:25 | static/electronic in-plane eps: median 2.06, > 2x for 394 of 751, max 12709 (soft polar modes make the static value unreliable for some materials; the electronic value stays primary)
+2026-12-03 10:02:25 | ---- part 1: fixed device-model parameters changed one at a time (central values, feasible rule) (10 rows) ----
+2026-12-03 10:02:25 |                                        change  n_feasible  mean_ln_ratio  sd_ln_ratio  kendall_tau_feasible_subset  top10_overlap  top30_overlap
+2026-12-03 10:02:25 |                                      beta = 5         730        0.00414      0.02108                       0.9875              9             29
+2026-12-03 10:02:25 |                                     beta = 20         730      -0.008289      0.04238                        0.978              8             29
+2026-12-03 10:02:25 |                                      C_it = 0         730        0.09561      0.02471                       0.9752              9             26
+2026-12-03 10:02:25 |                               C_it = 2 uF/cm2         730       -0.09646      0.02343                       0.9759             10             28
+2026-12-03 10:02:25 |                   g_v = 2 (all, as submitted)         730        0.02488      0.09199                       0.8934              4              8
+2026-12-03 10:02:25 |                                 g_v = 1 (all)         732        0.02485      0.07029                       0.9197              6             14
+2026-12-03 10:02:25 |                                 g_v = 4 (all)         720       -0.02417       0.1341                       0.8882              4              8
+2026-12-03 10:02:25 |                    gate = SG (submitted form)         730        -0.7533      0.08876                       0.9047              5              8
+2026-12-03 10:02:25 |                eps_ch static (ionic included)         730        -0.1084       0.4732                       0.8139              5             18
+2026-12-03 10:02:25 |     eps_ch with constant sheet polarizability         730       0.007689      0.04259                       0.9725              9             27
+2026-12-03 10:02:25 | [PASS] beta = 5: top-10 overlap 9/10, tau 0.987, material-specific SD of ln I_ON 0.021
+2026-12-03 10:02:25 | [PASS] beta = 20: top-10 overlap 8/10, tau 0.978, material-specific SD of ln I_ON 0.042
+2026-12-03 10:02:25 | [PASS] C_it = 0: top-10 overlap 9/10, tau 0.975, material-specific SD of ln I_ON 0.025
+2026-12-03 10:02:25 | [PASS] C_it = 2 uF/cm2: top-10 overlap 10/10, tau 0.976, material-specific SD of ln I_ON 0.023
+2026-12-03 10:02:25 | [WARN] g_v = 2 (all, as submitted): top-10 overlap 4/10, tau 0.893, material-specific SD of ln I_ON 0.092
+2026-12-03 10:02:25 | [WARN] g_v = 1 (all): top-10 overlap 6/10, tau 0.920, material-specific SD of ln I_ON 0.070
+2026-12-03 10:02:25 | [WARN] g_v = 4 (all): top-10 overlap 4/10, tau 0.888, material-specific SD of ln I_ON 0.134
+2026-12-03 10:02:25 | [WARN] gate = SG (submitted form): top-10 overlap 5/10, tau 0.905, material-specific SD of ln I_ON 0.089
+2026-12-03 10:02:25 | [WARN] eps_ch static (ionic included): top-10 overlap 5/10, tau 0.814, material-specific SD of ln I_ON 0.473
+2026-12-03 10:02:25 | [PASS] eps_ch with constant sheet polarizability: top-10 overlap 9/10, tau 0.972, material-specific SD of ln I_ON 0.043
+2026-12-03 10:02:25 | gate geometry (this run gate = DG, alternative = SG): DG/SG I_ON ratio = 2.12 on average (Klinkert 2020: 1.9 to 2.3; Ni 2016 MoS2 10 nm: 348/187 = 1.86); the ranking is nearly unchanged (tau 0.905) but the top 10 shares 5/10: the SG/DG mislabel mainly affects absolute currents and comparisons with DG references
+2026-12-03 10:02:25 | [PASS] sigma_delta from s08 (Klinkert benchmark) = 0.235 added to the grid
+2026-12-03 10:03:06 | ---- de-duplicating sigma_delta: the Klinkert residual also contains C2DB-vs-Klinkert band-parameter differences (6 rows) ----
+2026-12-03 10:03:06 |                                                         quantity   value
+2026-12-03 10:03:06 |              sigma_delta total (s08, Klinkert residual, ln I_ON)   0.235
+2026-12-03 10:03:06 |                 elasticity d ln I_ON / d ln m (median, feasible) -0.5306
+2026-12-03 10:03:06 |     code-to-code mass spread sigma_code (s02, Ha-Giustino SOC e)   0.131
+2026-12-03 10:03:06 |     per-material SD of ln I_ON from the parameter draws (median)  0.1049
+2026-12-03 10:03:06 |             NET sigma_delta, code-to-code part removed (primary)  0.2245
+2026-12-03 10:03:06 |      NET sigma_delta, all parameter spread removed (lower bound)  0.2103
+2026-12-03 10:03:06 | Rationale: ln I_Klinkert - ln I_model(theta_C2DB) = parameter difference (C2DB vs the reference's own DFT) + model-form error. The parameter draws (sigma_ln_m) already sample parameter error, so adding the TOTAL residual double counts. Primary: remove the code-to-code part; bound: remove all of it.
+2026-12-03 10:03:06 | model-form discrepancy (net, primary) 0.224 vs propagated parameter spread 0.105 per material: model-form error is 2.1x the input uncertainty that the paper propagated
+2026-12-03 10:03:06 | [PASS] sigma_delta bracket: lower bound 0.210 <= primary 0.224 <= total 0.235
+2026-12-03 10:03:06 |   sigma_delta=0.000 tau=0.789 res95=22.1% tied=37.9% top10=66.3%
+2026-12-03 10:03:07 |   sigma_delta=0.100 tau=0.717 res95=10.6% tied=50.1% top10=53.6%
+2026-12-03 10:03:07 |   sigma_delta=0.161 tau=0.654 res95=3.0% tied=59.1% top10=40.8%
+2026-12-03 10:03:07 |   sigma_delta=0.200 tau=0.614 res95=0.2% tied=63.2% top10=34.2%
+2026-12-03 10:03:07 |   sigma_delta=0.210 tau=0.605 res95=0.0% tied=63.7% top10=32.6%
+2026-12-03 10:03:07 |   sigma_delta=0.224 tau=0.591 res95=0.0% tied=64.1% top10=30.4%
+2026-12-03 10:03:08 |   sigma_delta=0.235 tau=0.581 res95=0.0% tied=63.9% top10=29.1%
+2026-12-03 10:03:08 |   sigma_delta=0.300 tau=0.525 res95=0.0% tied=69.2% top10=21.7%
+2026-12-03 10:03:08 |   sigma_delta=0.307 tau=0.519 res95=0.0% tied=69.9% top10=21.1%
+2026-12-03 10:03:08 | ---- part 2: material-specific model discrepancy delta_i ~ LogNormal(0, sigma_delta) (9 rows) ----
+2026-12-03 10:03:08 |      sigma_delta                                     basis  kendall_tau  top10_retention_pct  resolved_0.95_pct  tied_pct  mean_vs_lcb_overlap
+2026-12-03 10:03:08 |                0                                      grid       0.7891                66.33              22.07     37.93                    7
+2026-12-03 10:03:08 |              0.1                                      grid       0.7169                53.55              10.57     50.11                    9
+2026-12-03 10:03:08 |            0.161                 s08 bootstrap 90% CI, low       0.6537                40.77              2.989     59.08                    9
+2026-12-03 10:03:08 |              0.2                                      grid       0.6144                34.17             0.2299     63.22                    9
+2026-12-03 10:03:08 |             0.21 net of all parameter spread (lower bound)       0.6047                32.55                  0     63.68                    9
+2026-12-03 10:03:08 |            0.224 net of code-to-code mass spread (primary)       0.5913                30.38                  0     64.14                    9
+2026-12-03 10:03:08 |            0.235             s08 total (Klinkert residual)        0.581                29.15                  0     63.91                    9
+2026-12-03 10:03:08 |              0.3                                      grid       0.5247                21.72                  0      69.2                    9
+2026-12-03 10:03:08 |            0.307                s08 bootstrap 90% CI, high       0.5191                21.14                  0     69.89                    9
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.100: tau 0.717 (drop 0.072 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.161: tau 0.654 (drop 0.135 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.200: tau 0.614 (drop 0.175 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.210: tau 0.605 (drop 0.184 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.224: tau 0.591 (drop 0.198 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.235: tau 0.581 (drop 0.208 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.300: tau 0.525 (drop 0.264 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | [WARN] sigma_delta = 0.307: tau 0.519 (drop 0.270 from the parameter-only value 0.789)
+2026-12-03 10:03:08 | ---- part 3: sheet polarizability (eps - 1) t, C2DB vs reference (A) (10 rows) ----
+2026-12-03 10:03:08 |     formula      uid  t_c2db_A  eps_el_c2db  sheet_el_c2db_A  sheet_el_ref_A  ratio_el  sheet_static_c2db_A  sheet_static_ref_A  ratio_static
+2026-12-03 10:03:08 |        MoS2  1MoS2-1     3.127        25.88            77.81           87.98    0.8844                79.02               88.59        0.8919
+2026-12-03 10:03:08 |       MoSe2 1MoSe2-1     3.338         28.4            91.48           102.5    0.8921                95.24               106.4        0.8948
+2026-12-03 10:03:08 |       MoTe2 1MoTe2-1      3.61        33.96              119           132.8    0.8962                  132               146.3        0.9023
+2026-12-03 10:03:08 |         WS2   1WS2-1     3.146        23.28            70.08           79.56    0.8809                70.42               79.56        0.8851
+2026-12-03 10:03:08 |        WSe2  1WSe2-1     3.359        25.66            82.81           92.66    0.8937                84.47               94.61        0.8928
+2026-12-03 10:03:08 |        HfS2  1HfS2-1     2.896        16.64            45.29           52.81    0.8577                225.9               301.9        0.7483
+2026-12-03 10:03:08 |       HfSe2 1HfSe2-1     3.152        22.45            67.61           79.08     0.855                  342               502.7        0.6803
+2026-12-03 10:03:08 |        ZrS2  1ZrS2-1     2.892        19.28            52.86           58.55    0.9029                286.8               377.1        0.7605
+2026-12-03 10:03:08 |       TiNCl 2ClNTi-1     5.245        13.37            64.86           89.83    0.7221                583.5               579.3         1.007
+2026-12-03 10:03:08 |       TiNBr 2BrNTi-1     5.515        14.34            73.57           101.6    0.7238                515.8               554.5        0.9301
+2026-12-03 10:03:08 | [PASS] electronic sheet polarizability C2DB/reference: 0.72 to 0.90 (median 0.88) for 10 materials: a near-common offset, ranking-neutral (see the eps scaling rows below)
+2026-12-03 10:03:08 |   eps x0.6: tau 0.980, top10 9/10
+2026-12-03 10:03:08 |   eps x0.8: tau 0.989, top10 9/10
+2026-12-03 10:03:08 |   eps x1.25: tau 0.982, top10 9/10
+2026-12-03 10:03:09 | ---- part 3: uniform eps scaling (a common factor) (3 rows) ----
+2026-12-03 10:03:09 |      eps_scale  kendall_tau_vs_primary  top10_overlap  top30_overlap
+2026-12-03 10:03:09 |            0.6                  0.9803              9             27
+2026-12-03 10:03:09 |            0.8                   0.989              9             29
+2026-12-03 10:03:09 |           1.25                  0.9825              9             29
+2026-12-03 10:03:09 | [PASS] global eps scaling 0.6 to 1.25: top-10 overlap 9 to 9 of 10
+2026-12-03 10:03:09 | top tier (posterior mean, feasible rule, 751 materials): top 30 span 0.504 in ln I_ON (SD 0.121, largest adjacent gap 0.175); SD over the 728 materials with P(meets spec) >= 0.5: 0.389
+2026-12-03 10:03:09 |   adjacent top-30 gaps below sigma_delta = 0.161 (s08 bootstrap 90% CI, low): 28 of 29
+2026-12-03 10:03:09 |   adjacent top-30 gaps below sigma_delta = 0.210 (net of all parameter spread (lower bound)): 29 of 29
+2026-12-03 10:03:09 |   adjacent top-30 gaps below sigma_delta = 0.224 (net of code-to-code mass spread (primary)): 29 of 29
+2026-12-03 10:03:09 |   adjacent top-30 gaps below sigma_delta = 0.235 (s08 total (Klinkert residual)): 29 of 29
+2026-12-03 10:03:09 |   adjacent top-30 gaps below sigma_delta = 0.307 (s08 bootstrap 90% CI, high): 29 of 29
+2026-12-03 10:03:09 | [WARN] top tier: all 29 adjacent top-30 gaps are smaller than the net model discrepancy 0.224; the screening separates a top tier but cannot order materials within it
+2026-12-03 10:03:09 | s09 status summary: [PASS] 9  [WARN] 14  [FAIL] 0
+2026-12-03 10:03:09 | s09 DONE

@@ -1,0 +1,71 @@
+2026-12-03 10:47:51 | ==============================================================================
+2026-12-03 10:47:51 | s05_sobol_revised  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=all
+2026-12-03 10:47:51 | gap-sensitive (census spread > 0.30 dec on on/off): 70 of 754
+2026-12-03 10:47:59 |   saturated     submitted  done (20 materials)
+2026-12-03 10:48:04 |   saturated     consistent done (20 materials)
+2026-12-03 10:48:13 |   gap-sensitive submitted  done (20 materials)
+2026-12-03 10:48:18 |   gap-sensitive consistent done (20 materials)
+2026-12-03 10:48:18 | ---- Sobol total-order indices: median over the sampled materials (45 rows) ----
+2026-12-03 10:48:18 |            regime     design      fom         param  ST_median  ST_conf_median  n_materials  influential
+2026-12-03 10:48:18 |     gap-sensitive consistent feasible            Eg      1.001         0.05866           20         True
+2026-12-03 10:48:18 |     gap-sensitive consistent feasible mass (shared)    0.01759           0.013           20        False
+2026-12-03 10:48:18 |     gap-sensitive consistent feasible           eps          0               0           20        False
+2026-12-03 10:48:18 |     gap-sensitive consistent   on_off            Eg     0.9959         0.06108           20         True
+2026-12-03 10:48:18 |     gap-sensitive consistent   on_off mass (shared)   0.003534       0.0004208           20        False
+2026-12-03 10:48:18 |     gap-sensitive consistent   on_off           eps  4.845e-05       8.688e-06           20        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted feasible            Eg     0.9984         0.05685           19         True
+2026-12-03 10:48:18 |     gap-sensitive  submitted feasible       m_dos_e    0.01512         0.01016           19        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted feasible       m_dos_h    0.01441         0.01074           19        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted feasible      m_cond_h   0.007802        0.007843           19        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted feasible      m_cond_e   0.005869        0.006434           19        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted feasible           eps          0               0           19        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted   on_off            Eg     0.9962          0.0522           20         True
+2026-12-03 10:48:18 |     gap-sensitive  submitted   on_off      m_cond_e   0.002099       0.0002467           20        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted   on_off       m_dos_e   0.001455        0.000187           20        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted   on_off       m_dos_h   0.001045       0.0001497           20        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted   on_off      m_cond_h  0.0002707       4.104e-05           20        False
+2026-12-03 10:48:18 |     gap-sensitive  submitted   on_off           eps  4.333e-05       4.636e-06           20        False
+2026-12-03 10:48:18 |         saturated consistent     I_ON mass (shared)     0.9998         0.06158           15         True
+2026-12-03 10:48:18 |         saturated consistent     I_ON           eps  7.709e-05       1.413e-05           15        False
+2026-12-03 10:48:18 |         saturated consistent     I_ON            Eg  5.215e-09       5.302e-10           15        False
+2026-12-03 10:48:18 |         saturated consistent feasible            Eg      1.013         0.08926            5         True
+2026-12-03 10:48:18 |         saturated consistent feasible           eps          0               0            5        False
+2026-12-03 10:48:18 |         saturated consistent feasible mass (shared)          0               0            5        False
+2026-12-03 10:48:18 |         saturated consistent   on_off mass (shared)     0.9995         0.06159           20         True
+2026-12-03 10:48:18 |         saturated consistent   on_off           eps  7.811e-05       1.781e-05           20        False
+2026-12-03 10:48:18 |         saturated consistent   on_off            Eg  1.724e-08       2.363e-09           20        False
+2026-12-03 10:48:18 |         saturated  submitted     I_ON      m_cond_e     0.9488         0.05619           18         True
+2026-12-03 10:48:18 |         saturated  submitted     I_ON       m_dos_e    0.05111        0.004328           18         True
+2026-12-03 10:48:18 |         saturated  submitted     I_ON           eps   3.45e-05       3.462e-06           18        False
+2026-12-03 10:48:18 |         saturated  submitted     I_ON            Eg  1.296e-09       1.274e-10           18        False
+2026-12-03 10:48:18 |         saturated  submitted     I_ON      m_cond_h          0               0           18        False
+2026-12-03 10:48:18 |         saturated  submitted     I_ON       m_dos_h          0               0           18        False
+2026-12-03 10:48:18 |         saturated  submitted feasible            Eg      1.006          0.1157            2         True
+2026-12-03 10:48:18 |         saturated  submitted feasible       m_dos_h     0.1307         0.06845            2         True
+2026-12-03 10:48:18 |         saturated  submitted feasible      m_cond_h    0.07581         0.07572            2        False
+2026-12-03 10:48:18 |         saturated  submitted feasible       m_dos_e    0.07581          0.0747            2        False
+2026-12-03 10:48:18 |         saturated  submitted feasible      m_cond_e    0.05968         0.06878            2        False
+2026-12-03 10:48:18 |         saturated  submitted feasible           eps          0               0            2        False
+2026-12-03 10:48:18 |         saturated  submitted   on_off      m_cond_e      0.947         0.05626           20         True
+2026-12-03 10:48:18 |         saturated  submitted   on_off       m_dos_e    0.05111        0.004439           20         True
+2026-12-03 10:48:18 |         saturated  submitted   on_off           eps  7.036e-05       7.054e-06           20        False
+2026-12-03 10:48:18 |         saturated  submitted   on_off            Eg  3.665e-09       3.207e-10           20        False
+2026-12-03 10:48:18 |         saturated  submitted   on_off      m_cond_h          0               0           20        False
+2026-12-03 10:48:18 |         saturated  submitted   on_off       m_dos_h          0               0           20        False
+2026-12-03 10:48:18 | [PASS] submitted design, saturated regime: m_cond_e ST = 0.947 (submitted value 0.957 +- 0.02; gate = DG, valley = g_eff)
+2026-12-03 10:48:18 | [WARN] 9 'feasible'-indicator rows rest on fewer than 10 materials (n = [2, 5]), with ST confidence up to 0.12: do not report them; in the saturated regime the feasibility indicator is almost constant
+2026-12-03 10:48:18 | [PASS] gap-sensitive regime: E_g dominates on/off, ST = 0.996 > 0.9
+2026-12-03 10:48:18 | [PASS] shared-mass design, saturated regime: the single mass factor carries ST = 1.000; the submitted split into four independent masses was a design artefact, not a physical attribution
+2026-12-03 10:48:18 |   gap-sensitive consistent feasible n=20 dominant=Eg             ST=1.001  E_g ST=1.001
+2026-12-03 10:48:18 |   gap-sensitive consistent on_off   n=20 dominant=Eg             ST=0.996  E_g ST=0.996
+2026-12-03 10:48:18 |   gap-sensitive submitted  feasible n=19 dominant=Eg             ST=0.998  E_g ST=0.998
+2026-12-03 10:48:18 |   gap-sensitive submitted  on_off   n=20 dominant=Eg             ST=0.996  E_g ST=0.996
+2026-12-03 10:48:18 |   saturated     consistent I_ON     n=15 dominant=mass (shared)  ST=1.000  E_g ST=0.000
+2026-12-03 10:48:18 |   saturated     consistent feasible n= 5 dominant=Eg             ST=1.013  E_g ST=1.013
+2026-12-03 10:48:18 |   saturated     consistent on_off   n=20 dominant=mass (shared)  ST=1.000  E_g ST=0.000
+2026-12-03 10:48:18 |   saturated     submitted  I_ON     n=18 dominant=m_cond_e       ST=0.949  E_g ST=0.000
+2026-12-03 10:48:18 |   saturated     submitted  feasible n= 2 dominant=Eg             ST=1.006  E_g ST=1.006
+2026-12-03 10:48:18 |   saturated     submitted  on_off   n=20 dominant=m_cond_e       ST=0.947  E_g ST=0.000
+2026-12-03 10:48:19 |   figure -> /content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff/figures/fig4_revised_sobol.pdf / .png
+2026-12-03 10:48:19 | s05 status summary: [PASS] 3  [WARN] 1  [FAIL] 0
+2026-12-03 10:48:19 | s05 DONE

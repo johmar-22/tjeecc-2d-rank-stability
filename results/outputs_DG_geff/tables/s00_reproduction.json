@@ -1,0 +1,15 @@
+{
+  "unit_tests": true,
+  "central_identical": true,
+  "section52": {
+    "resolved_095": 15.4,
+    "tied": 21.4,
+    "entropy_all": 0.812,
+    "entropy_top30": 0.561,
+    "lcb_overlap": 4
+  },
+  "section52_reproduced": true,
+  "validation_identical": true,
+  "flux_integral_identical": true,
+  "PASS": true
+}

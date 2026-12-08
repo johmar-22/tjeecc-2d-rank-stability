@@ -1,0 +1,42 @@
+2026-12-03 10:05:18 | ==============================================================================
+2026-12-03 10:05:18 | s00_reproduce_and_check  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=all
+2026-12-03 10:05:18 | 1. unit tests
+2026-12-03 10:05:18 |   ok   (a) non-degenerate saturated limit: I_n -> q n_s v_T with the two-stream n_s   ratio=1.0001
+2026-12-03 10:05:18 |   ok   (b) legacy current is twice Natori's Eq. (8) at the same u   2.000000
+2026-12-03 10:05:18 |   ok   (c) thermionic limit (kT/q) ln10 at 300 K is 59.5 mV/dec   59.53 mV/dec
+2026-12-03 10:05:18 |   ok   (f) on/off increases with E_g   
+2026-12-03 10:05:18 |   ok   (g) feasibility flag: E_g = 2.0 eV feasible   
+2026-12-03 10:05:18 |   ok   (h) feasibility flag: E_g = 0.6 eV infeasible at V_DD = 0.65 V   I_OFF=2.13e+03 A/m
+2026-12-03 10:05:18 |   ok   (i) p-type == n-type for symmetric bands   2122.44 vs 2122.44
+2026-12-03 10:05:18 |   ok   (j) explicit defaults reproduce defaults   
+2026-12-03 10:05:18 |   ok   (k) gate = 'SG' is numerically identical to gate = 'as_submitted'   
+2026-12-03 10:05:18 |   ok   (l) gate = 'DG': I_ON(DG)/I_ON(SG) within 1.6 to 2.6 and thermionic limit <= SS(DG) < SS(SG)   ratio 2.194, SS 70.0 -> 64.7 mV/dec
+2026-12-03 10:05:18 | [PASS] device-model unit tests (cell10 set + revision additions, gate tests k and l)
+2026-12-03 10:05:18 | 2. central figures of merit vs stored device_parameters.parquet
+2026-12-03 10:05:18 | [PASS] central I_ON / I_OFF identical to device_parameters.parquet (max rel. diff 4.4e-16 / 2.2e-16, 754 materials)
+2026-12-03 10:05:18 | 3. Section 5.2 statistics with the cell13 random sequence
+2026-12-03 10:06:33 | ---- Section 5.2 statistics (2 rows) ----
+2026-12-03 10:06:33 |           source  resolved_095  tied  entropy_all  entropy_top30  lcb_overlap
+2026-12-03 10:06:33 |        published          15.4  21.4        0.812          0.561            4
+2026-12-03 10:06:33 |     this package          15.4  21.4        0.812          0.561            4
+2026-12-03 10:06:33 | [PASS] Section 5.2 statistics reproduced exactly
+2026-12-03 10:06:33 | 4. Table 3 validation ratios vs table8_validation_real.csv
+2026-12-03 10:06:33 | ---- Table 3 currents, recomputed vs stored (8 rows) ----
+2026-12-03 10:06:33 |     formula      cls  L_g  I_ON_model  I_ON_stored  identical
+2026-12-03 10:06:33 |        MoS2 EMA-NEGF    6        1228         1228       True
+2026-12-03 10:06:33 |        MoS2 EMA-NEGF    8        1651         1651       True
+2026-12-03 10:06:33 |        MoS2 DFT-NEGF   10        1239         1239       True
+2026-12-03 10:06:33 |        MoS2 DFT-NEGF    8        1066         1066       True
+2026-12-03 10:06:33 |        MoS2 DFT-NEGF    6       677.5        677.5       True
+2026-12-03 10:06:33 |        WSe2 DFT-NEGF    5        1028         1028       True
+2026-12-03 10:06:33 |        WSe2 DFT-NEGF    7        2295         2295       True
+2026-12-03 10:06:33 |        WSe2 DFT-NEGF    9        3029         3029       True
+2026-12-03 10:06:33 | [PASS] Table 3 model currents identical to table8_validation_real.csv
+2026-12-03 10:06:33 | 5. Natori statistics against a direct k-space integration, every material of this run at its own off and on point
+2026-12-03 10:08:50 |   natori        754 materials x 2 points: max |ratio - 1| density 1.94e-05, current 3.80e-03; median I_n ratio 1.0001, median n_s ratio at the on point 1.0000
+2026-12-03 10:08:50 | [PASS] Natori statistics match the k-space integral for all 754 materials of this run at their off and on points (density within 1.9e-05, current within 3.8e-03; the current tolerance 5e-3 covers the 0.38 percent error of the Bednarczyk F1/2)
+2026-12-03 10:08:52 |   as_submitted  10 materials x 2 points: max |ratio - 1| density 1.00e+00, current 1.01e+00; median I_n ratio 2.0001, median n_s ratio at the on point 2.0000
+2026-12-03 10:08:52 | [PASS] the submitted statistics fail the same test (current off by a factor 2.000 for the 10 leading materials): the check detects the r1.3.3 error
+2026-12-03 10:08:52 | [PASS] REPRODUCTION GATE (all checks above)
+2026-12-03 10:08:52 | s00 status summary: [PASS] 7  [WARN] 0  [FAIL] 0
+2026-12-03 10:08:52 | s00 DONE

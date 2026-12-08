@@ -41,8 +41,11 @@ log(f"[step4] device-ready: {len(dev):,}")
 # measured. The least we can do is confirm the central values against
 # literature for well-characterised monolayers.
 log("--- preflight: C2DB m_dos vs literature (m_0) ---")
-LIT = {"MoS2": 0.47, "WS2": 0.27, "WSe2": 0.29, "MoSe2": 0.58,
-       "MoTe2": 0.61, "BN": 0.97}
+# Kormanyos et al., 2D Mater. 2, 022001 (2015), Table 3, (PBE, PBE) row of m_cb^(2): the lower
+# spin-split conduction band at K, which is the conduction-band minimum. BN: Bruzzone and Fiori,
+# Appl. Phys. Lett. 99, 222108 (2011).
+LIT = {"MoS2": 0.44, "WS2": 0.36, "WSe2": 0.40, "MoSe2": 0.50,
+       "MoTe2": 0.51, "BN": 0.97}
 def ckey(f):
     rc = Composition(f).reduced_composition.get_el_amt_dict()
     return "-".join(f"{e}{int(round(n))}" for e, n in sorted(rc.items()))

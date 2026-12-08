@@ -64,13 +64,13 @@ REF = [
          cls="DFT-NEGF", ptype=True,
          cite="Sun et al., ACS Appl. Mater. Interfaces 12, 20633 (2020), "
               "Table 1, DG ML WSe2 p-type, L_UL = 0",
-         doi="10.1021/acsami.0c04008"),
+         doi="10.1021/acsami.0c01750"),
     dict(formula="WSe2", I_ON=1302, L_g=7.0,  V_DD=0.69, I_OFF_uA=0.1, EOT=0.48,
          cls="DFT-NEGF", ptype=True,
-         cite="Sun et al. (2020), Table 1", doi="10.1021/acsami.0c04008"),
+         cite="Sun et al. (2020), Table 1", doi="10.1021/acsami.0c01750"),
     dict(formula="WSe2", I_ON=1292, L_g=9.0,  V_DD=0.72, I_OFF_uA=0.1, EOT=0.48,
          cls="DFT-NEGF", ptype=True,
-         cite="Sun et al. (2020), Table 1", doi="10.1021/acsami.0c04008"),
+         cite="Sun et al. (2020), Table 1", doi="10.1021/acsami.0c01750"),
 ]
 pd.DataFrame(REF).to_csv(REFS, index=False)
 log(f"[cell16] reference table -> {REFS}")

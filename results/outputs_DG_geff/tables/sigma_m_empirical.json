@@ -1,0 +1,97 @@
+{
+  "rasmussen_thygesen_e": {
+    "n": 27,
+    "common_median": -0.19678294830071263,
+    "specific_robust_sd": 0.2194281177783217,
+    "specific_robust_sd_90ci": [
+      0.09091989516867433,
+      0.29885819275663755
+    ],
+    "plain_sd": 0.22317034484133202,
+    "tail_fraction": 0.0
+  },
+  "rasmussen_thygesen_h": {
+    "n": 27,
+    "common_median": -0.05597628890964524,
+    "specific_robust_sd": 0.21455260342196328,
+    "specific_robust_sd_90ci": [
+      0.08812887790140062,
+      0.7331057564059649
+    ],
+    "plain_sd": 0.7207163042073258,
+    "tail_fraction": 0.2962962962962963
+  },
+  "ha_giustino_S2_e": {
+    "n": 47,
+    "common_median": -0.10865894932287917,
+    "specific_robust_sd": 0.13110831981243068,
+    "specific_robust_sd_90ci": [
+      0.10740488964288059,
+      0.20309723608563096
+    ],
+    "plain_sd": 0.5871874266113851,
+    "tail_fraction": 0.1276595744680851
+  },
+  "ha_giustino_S2_h": {
+    "n": 47,
+    "common_median": -0.20780818346312244,
+    "specific_robust_sd": 0.2899087968029142,
+    "specific_robust_sd_90ci": [
+      0.18414514799041404,
+      0.3541847335662062
+    ],
+    "plain_sd": 0.3605149802481943,
+    "tail_fraction": 0.02127659574468085
+  },
+  "ha_giustino_S1_e": {
+    "n": 63,
+    "common_median": -0.04577117738286814,
+    "specific_robust_sd": 0.06915028884718137,
+    "specific_robust_sd_90ci": [
+      0.04489718754313503,
+      0.10980322979431116
+    ],
+    "plain_sd": 0.5053797477628204,
+    "tail_fraction": 0.2222222222222222
+  },
+  "ha_giustino_S1_h": {
+    "n": 63,
+    "common_median": -0.23895324148139468,
+    "specific_robust_sd": 0.3019317647505657,
+    "specific_robust_sd_90ci": [
+      0.21336973000332066,
+      0.4080676030549167
+    ],
+    "plain_sd": 0.42872533842292504,
+    "tail_fraction": 0.06349206349206349
+  },
+  "kormanyos_HSE_vs_PBE_cb": {
+    "n": 12,
+    "common_median": -0.02224786172283111,
+    "specific_robust_sd": 0.01904171096191941,
+    "specific_robust_sd_90ci": [
+      0.003927419515180271,
+      0.042399881949523856
+    ],
+    "plain_sd": 0.029754015588838778,
+    "tail_fraction": 0.16666666666666666
+  },
+  "recommendation": {
+    "sigma_ln_m_empirical": 0.219,
+    "basis": "material-specific robust spread of ln(m_C2DB/m_G0W0), electrons (Rasmussen-Thygesen 2015)",
+    "n": 27,
+    "ci90": [
+      0.09091989516867433,
+      0.29885819275663755
+    ],
+    "bracket_low_code_to_code": 0.131,
+    "bracket_note": "Ha-Giustino (same functional, different code, SOC) gives the lower bound; Rasmussen-Thygesen (G0W0 vs PBE) the recommended value",
+    "tail_fraction_code_to_code": 0.1276595744680851,
+    "caveats": [
+      "Rasmussen-Thygesen fit 19 k-points of a 30x30 mesh: part of the spread is fitting error (conservative)",
+      "Ha-Giustino masses are 300 K thermal averages; C2DB are band-edge curvatures",
+      "matched sets are dominated by TMDs/TMOs; heavy-element compounds of the shortlist are under-represented",
+      "the common (order-preserving) part is NOT used as a ranking uncertainty"
+    ]
+  }
+}

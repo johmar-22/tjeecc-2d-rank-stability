@@ -1,0 +1,7 @@
+set,n_beyond_mahal95,n_outside_box,n_anchored,beyond95,outside_box
+"Fig5 top30 central, submitted",2,3,8.0,Cl1-N1-Ti1;Br1-N1-Ti1,As1-Ir1-Te3;I1-Pt1;Hf3-N2-O2
+"Fig5 top30 central, feasible",3,0,8.0,Cl1-N1-Ti1;Br1-N1-Ti1;Br1-Cl1-N2-Ti2,
+"Table4 mean column, submitted",0,3,,,I1-Pt1;As1-Ir1-Te3;Hf3-N2-O2
+"Table4 lcb column, submitted",0,1,,,As1-Ir1-Te3
+"Table4 mean column, feasible",1,0,,Cl1-N1-Ti1,
+"Table4 lcb column, feasible",0,0,,,

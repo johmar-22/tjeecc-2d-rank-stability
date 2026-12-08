@@ -1,0 +1,33 @@
+2026-12-03 12:32:41 | ==============================================================================
+2026-12-03 12:32:41 | s15_gap_census  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r141/outputs_DG_geff_nokp  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=kp
+2026-12-03 12:32:41 | material set: 751 materials; gate DG; valley model g_eff; NS = 128; threshold 0.3 decades on log10(I_ON/I_OFF), 16th to 84th percentile
+2026-12-03 12:32:41 | [PASS] gap draws aligned with the materials (max relative deviation of the draw mean from E_mean 0.076)
+2026-12-03 12:32:46 |   [A cell11 reproduction (SG, g_v = 2, as_submitted statistics)] 4.6 s
+2026-12-03 12:32:51 |   [B bridge (SG, g_v = 2, Natori statistics)] 5.0 s
+2026-12-03 12:32:56 |   [C primary (DG, valley g_eff, Natori statistics)] 4.9 s
+2026-12-03 12:32:56 | [PASS] cell11 census reproduced for 751 of 751 materials: max |spread difference| 8.9e-16 decades, classification identical = True
+2026-12-03 12:32:56 | ---- census results ----
+2026-12-03 12:32:56 |   A cell11 model (SG, g_v = 2, as_submitted): 70 of 751 gap sensitive; calibrated gap 0.38 to 1.44 eV (median 1.20); others median 2.94 eV
+2026-12-03 12:32:56 |   B SG, g_v = 2, Natori statistics      : 62 of 751 gap sensitive; calibrated gap 0.38 to 1.41 eV (median 1.18); others median 2.90 eV
+2026-12-03 12:32:56 |   C primary (DG, g_eff, Natori)     : 62 of 751 gap sensitive; calibrated gap 0.38 to 1.41 eV (median 1.18); others median 2.90 eV
+2026-12-03 12:32:56 |   A -> C (cell11 census vs primary census): common 62; only in first 8; only in second 0
+2026-12-03 12:32:56 |     only in first : Cr1-O2 (1.43 eV), Br4-Cl1-Hf2-I1 (1.42 eV), Hf1-P1-Se3 (1.40 eV), Br4-Ga1-Ir2-Rh1-S4 (1.39 eV), Ag1-Br4-Cl2-Ga1 (1.44 eV), Ge1-In1-Se1 (1.32 eV), In1-Si1-Te1 (1.32 eV), Ag1-Al1-P2-Te6 (1.36 eV)
+2026-12-03 12:32:56 |   B -> C (gate and valley): common 60; only in first 2; only in second 2
+2026-12-03 12:32:56 |     only in first : Br4-Ga1-Ir2-Rh1-S4 (1.39 eV), In1-Si1-Te1 (1.32 eV)
+2026-12-03 12:32:56 |     only in second: Br1-I1-Ti1 (1.39 eV), Ru1-Te2 (1.41 eV)
+2026-12-03 12:32:56 |   A -> B (carrier statistics): common 62; only in first 8; only in second 0
+2026-12-03 12:32:56 |     only in first : Cr1-O2 (1.43 eV), Br4-Cl1-Hf2-I1 (1.42 eV), Br1-I1-Ti1 (1.39 eV), Hf1-P1-Se3 (1.40 eV), Ag1-Br4-Cl2-Ga1 (1.44 eV), Ge1-In1-Se1 (1.32 eV), Ru1-Te2 (1.41 eV), Ag1-Al1-P2-Te6 (1.36 eV)
+2026-12-03 12:32:56 | [PASS] all 21 materials that miss the off-current specification at central values are gap sensitive in the primary census (21 of them)
+2026-12-03 12:32:56 |   primary census: 7 gap-insensitive materials lie inside the gap range of the sensitive set (the gap alone does not decide the regime; masses and valley counts set the ambipolar floor)
+2026-12-03 12:32:56 |   median 16-84 % spread of log10(I_ON/I_OFF), primary: sensitive 1.360 dec, insensitive 0.0000 dec
+2026-12-03 12:32:56 |   Eq. (4) natural length (DG): L_g/lambda min 1.3, 5th percentile 11.7, median 19.6; below 10: 17; below 5: 1 of 751
+2026-12-03 12:32:56 | [WARN] L_g/lambda < 5, outside the long-channel form of Yan et al. 1992 (Eq. 17): S1-Ta2-Te2 (L_g/lambda 1.3, central rank 750 of 751 under the feasibility rule, meets the specification at central values: False)
+2026-12-03 12:32:56 |   L_g/lambda in the central top 30 (feasibility rule): min 9.3, median 15.5
+2026-12-03 12:32:56 |   -> /content/drive/MyDrive/TJEECC/revision_jce_r1/r141/outputs_DG_geff_nokp/tables/gap_sensitivity_census_r141.csv (read by load_inputs from now on)
+2026-12-03 12:32:56 | ---- census summary (3 rows) ----
+2026-12-03 12:32:56 |           census  n_sensitive  gap_min  gap_max  gap_median_sensitive  gap_median_insensitive
+2026-12-03 12:32:56 |     cell11_model           70    0.377    1.439                 1.205                   2.940
+2026-12-03 12:32:56 |     sg_g2_natori           62    0.377    1.410                 1.177                   2.904
+2026-12-03 12:32:56 |          primary           62    0.377    1.410                 1.177                   2.904
+2026-12-03 12:32:56 | s15_gap_census status summary: [PASS] 3  [WARN] 1  [FAIL] 0
+2026-12-03 12:32:56 | s15_gap_census DONE

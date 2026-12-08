@@ -1,8 +1,8 @@
-Licence for the derived data in this repository
-===============================================
+Licence for the data in this repository
+=======================================
 
-The files under data/processed/, figures/ and logs/ are derived data produced
-by the analysis code in this repository. They are released under the
+The files under data/processed/, data_inputs/, results/ and logs/ are released
+under the
 
     Creative Commons Attribution 4.0 International License (CC BY 4.0)
     https://creativecommons.org/licenses/by/4.0/
@@ -10,18 +10,22 @@ by the analysis code in this repository. They are released under the
 Attribute as:
 
     Omar JM. Rank stability of two-dimensional transistor channel screening
-    under first-principles uncertainty. Derived data. 2026.
-    https://orcid.org/0009-0005-3495-1722
+    under first-principles uncertainty in the ballistic limit: derived data and
+    results. 2026. https://github.com/johmar-22/tjeecc-2d-rank-stability
+
+The tables in data_inputs/ hold values transcribed from published articles;
+each row names its source, and those articles should be cited with the data.
 
 UPSTREAM DATA IS NOT COVERED BY THIS LICENCE
 --------------------------------------------
-These files are derived from two third-party databases, which carry their own
-terms and are NOT redistributed here:
+The derived files are computed from two third-party databases, which carry
+their own terms and are NOT redistributed here:
 
   * C2DB - Computational 2D Materials Database, CAMD, Technical University of
     Denmark.  https://www.2dhub.org/c2db/c2db.html   doi:10.11583/DTU.14616660
     The full C2DB dataset is provided by its authors UPON REQUEST and is not
     redistributed here or by the author of this work. Obtain it from CAMD.
+    The derived files keep only the C2DB quantities that the analysis reads.
     Cite: Haastrup et al., 2D Materials 5, 042002 (2018);
           Gjerding et al., 2D Materials 8, 044002 (2021).
 

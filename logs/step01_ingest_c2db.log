@@ -1242,3 +1242,155 @@
 2026-08-16 21:44:35 | INFO    |   Caption: 'Analysis pipeline. Materials data from C2DB and JARVIS-DFT are screened for stability and band parabolicity, the band gap is calibrated against G0W0 anchors with cross-validated predictive intervals, and the resulting uncertainty is propagated through a ballistic ambipolar double-gate device model to rank-stability and sensitivity metrics.'
 2026-08-16 21:44:35 | INFO    | [cell18] DONE
 
+2026-08-19 07:35:46 | INFO    | === SESSION START: step01_ingest_c2db ===
+2026-08-19 07:35:48 | INFO    | UTC time        : 2026-08-19T07:35:48+00:00
+2026-08-19 07:35:48 | INFO    | Python          : 3.12.13 (Linux-6.6.122+-x86_64-with-glibc2.35)
+2026-08-19 07:35:48 | INFO    | Seed            : 20260815
+2026-08-19 07:35:48 | INFO    | ROOT            : /content/drive/MyDrive/TJEECC
+2026-08-19 07:35:48 | INFO    | Log file        : /content/drive/MyDrive/TJEECC/logs/step01_ingest_c2db.log
+2026-08-19 07:35:48 | INFO    | --- package versions ---
+2026-08-19 07:35:48 | INFO    |   ase           : 3.29.0
+2026-08-19 07:35:48 | INFO    |   pymatgen      : 2026.5.4
+2026-08-19 07:35:48 | INFO    |   jarvis-tools  : 2026.6.12
+2026-08-19 07:35:48 | INFO    |   SALib         : 1.5.2
+2026-08-19 07:35:48 | INFO    |   numpyro       : 0.21.0
+2026-08-19 07:35:48 | INFO    |   arviz         : 0.22.0
+2026-08-19 07:35:48 | INFO    |   tqdm          : 4.67.3
+2026-08-19 07:35:48 | INFO    |   pyarrow       : 18.1.0
+2026-08-19 07:35:48 | INFO    |   numpy         : 2.0.2
+2026-08-19 07:35:48 | INFO    |   scipy         : 1.16.3
+2026-08-19 07:35:48 | INFO    |   pandas        : 2.2.3
+2026-08-19 07:35:48 | INFO    |   matplotlib    : 3.10.0
+2026-08-19 07:35:48 | INFO    |   jax           : 0.7.2
+2026-08-19 07:35:48 | INFO    |   jaxlib        : 0.7.2
+2026-08-19 07:35:48 | INFO    | --- hardware ---
+2026-08-19 07:35:48 | INFO    |   /content disk : 188.5 GB free of 235.7 GB (47.1 GB used)
+2026-08-19 07:35:48 | INFO    |   Drive         : 179.1 GB free of 235.7 GB
+2026-08-19 07:35:48 | INFO    |   RAM           : 51.0 GB total, 48.0 GB available
+2026-08-19 07:35:48 | INFO    |   CPU cores     : 8
+2026-08-19 07:35:48 | INFO    |   GPU           : Tesla T4, 15360 MiB, 580.82.07
+2026-08-19 07:35:51 | INFO    |   JAX backend   : gpu  devices=[CudaDevice(id=0)]
+2026-08-19 07:35:51 | INFO    |   MCMC plan     : chain_method='vectorized' (single GPU)
+2026-08-19 07:35:51 | INFO    |   numpyro plat  : cuda
+2026-08-19 07:35:51 | INFO    |   jax_enable_x64: True
+2026-08-19 07:35:51 | INFO    |   NOTE: Tesla T4 has weak FP64. With jax_enable_x64=True the Step 4 MCMC may run faster on a CPU high-RAM runtime. Time both before choosing.
+2026-08-19 07:35:51 | INFO    | --- data files ---
+2026-08-19 07:35:51 | INFO    |   OK      c2db.db        0.07 GB
+2026-08-19 07:35:51 | INFO    |   OK      c2db.tar.gz    0.42 GB
+2026-08-19 07:35:51 | INFO    | === BOOTSTRAP COMPLETE: step01_ingest_c2db ===
+
+2026-08-19 07:37:03 | INFO    | [step4] device-ready: 1,085
+2026-08-19 07:37:03 | INFO    | --- preflight: C2DB m_dos vs literature (m_0) ---
+2026-08-19 07:37:03 | INFO    |   OK  MoS2    C2DB=0.427  lit=0.47  rel=9%
+2026-08-19 07:37:03 | INFO    |   OFF WS2     C2DB=0.373  lit=0.27  rel=38%
+2026-08-19 07:37:03 | INFO    |   OK  WSe2    C2DB=0.353  lit=0.29  rel=22%
+2026-08-19 07:37:03 | INFO    |   OK  MoSe2   C2DB=0.492  lit=0.58  rel=15%
+2026-08-19 07:37:03 | INFO    |   OK  MoTe2   C2DB=0.472  lit=0.61  rel=23%
+2026-08-19 07:37:03 | INFO    |   OK  BN      C2DB=0.934  lit=0.97  rel=4%
+2026-08-19 07:37:03 | INFO    |   5/6 within 35% of literature. PBE masses are typically within 10-30% of experiment, so this is the expected band. If most are OFF, stop: the mass column is wrong and Step 5 will inherit it.
+2026-08-19 07:37:03 | INFO    | [step4] N=1,085 materials, 129 with a G0W0 anchor
+2026-08-19 07:37:03 | INFO    |   PBE  gap: median=1.348  range=[0.30,6.88]
+2026-08-19 07:37:03 | INFO    |   HSE  gap: median=2.261
+2026-08-19 07:37:03 | INFO    |   G0W0 gap: median=2.266
+2026-08-19 07:37:03 | INFO    | [step4] NUTS: 4 chains, 1000 warmup, 2000 samples, chain_method='vectorized', backend=gpu
+2026-08-19 07:39:38 | INFO    | [step4] sampling finished in 2.6 min
+2026-08-19 07:39:41 | INFO    | --- global parameter posteriors ---
+2026-08-19 07:39:41 | INFO    |                mean      sd  hdi_3%  hdi_97%  mcse_mean  mcse_sd  ess_bulk  ess_tail   r_hat
+2026-08-19 07:39:41 | INFO    |   mu_pop     1.0228  0.0291  0.9608   1.0677     0.0081   0.0042   14.9640   30.2715  1.2071
+2026-08-19 07:39:41 | INFO    |   tau_pop    0.5974  0.0242  0.5657   0.6607     0.0074   0.0064   14.9489   15.0532  1.2010
+2026-08-19 07:39:41 | INFO    |   alpha_pbe -0.2652  0.0409 -0.3296  -0.1813     0.0114   0.0060   14.6766   22.3484  1.1883
+2026-08-19 07:39:41 | INFO    |   beta_pbe   0.6085  0.0092  0.5905   0.6242     0.0012   0.0005   62.2440   93.9369  1.0527
+2026-08-19 07:39:41 | INFO    |   alpha_hse  0.2272  0.0607  0.1290   0.3507     0.0182   0.0083   12.2064   21.6786  1.2360
+2026-08-19 07:39:41 | INFO    |   beta_hse   0.7434  0.0126  0.7187   0.7643     0.0026   0.0013   25.4867   30.9373  1.1028
+2026-08-19 07:39:41 | INFO    |   sigma_pbe  0.1109  0.0412  0.0428   0.1672     0.0153   0.0048    8.3861   35.5869  1.4202
+2026-08-19 07:39:41 | INFO    |   sigma_hse  0.2962  0.0234  0.2552   0.3334     0.0076   0.0008    9.6374   66.0646  1.3325
+2026-08-19 07:39:41 | INFO    |   sigma_gw   0.2742  0.0608  0.1632   0.3828     0.0204   0.0062    9.4577   23.7014  1.3484
+2026-08-19 07:40:34 | INFO    | --- convergence ---
+2026-08-19 07:40:34 | INFO    |   max r_hat   = 1.4202  (must be < 1.01)
+2026-08-19 07:40:34 | INFO    |   min ess_bulk= 8    (must be > 400)
+2026-08-19 07:40:34 | INFO    |   divergences = 529
+2026-08-19 07:40:34 | INFO    |   *** CONVERGENCE FAILED. Do not use these posteriors. Try target_accept_prob=0.95, max_tree_depth=12, or switch runtime (T4 float64 is slow; a CPU high-RAM runtime is often faster here).
+2026-08-19 07:40:34 | INFO    | --- physics sanity ---
+2026-08-19 07:40:34 | INFO    |   PBE: gap ~ -0.265 + 0.609 * E_true
+2026-08-19 07:40:34 | INFO    |   HSE: gap ~ +0.227 + 0.743 * E_true
+2026-08-19 07:40:34 | INFO    |   implied PBE underestimation at E_true=2 eV: 52%
+2026-08-19 07:40:34 | INFO    |   implied HSE underestimation at E_true=2 eV: 14%
+2026-08-19 07:40:34 | INFO    |   Literature expects PBE to underestimate by roughly 30-50% and HSE by much less. If PBE comes out as an OVERestimate, the data plumbing is wrong, not the physics.
+2026-08-19 07:40:34 | INFO    |   PPC obs_pbe: pearson r=1.0000  RMSE=0.000 eV
+2026-08-19 07:40:34 | INFO    |   PPC obs_hse: pearson r=1.0000  RMSE=0.000 eV
+2026-08-19 07:40:36 | INFO    | [step4] saved /content/drive/MyDrive/TJEECC/data/processed/gap_posterior.npy  shape=(1085, 1000)  dtype=float32
+2026-08-19 07:40:36 | INFO    | [step4] saved /content/drive/MyDrive/TJEECC/data/processed/gap_posterior_uids.csv  (row order matches the .npy)
+2026-08-19 07:40:36 | INFO    |   per-material relative posterior width: median=6.5%  p90=13.5%
+2026-08-19 07:40:36 | INFO    |   Materials WITHOUT a G0W0 anchor should show visibly wider posteriors. If they do not, the anchors are not informing the model and the identifiability assumption needs re-examining.
+2026-08-19 07:40:36 | INFO    |     with G0W0   (n=129): median width 6.7%
+2026-08-19 07:40:36 | INFO    |     without     (n=956): median width 6.5%
+2026-08-19 07:40:37 | INFO    | [step4] updated /content/drive/MyDrive/TJEECC/data/processed/uncertainty_scales.json
+2026-08-19 07:40:37 | INFO    | [step4] DONE
+
+2026-08-19 07:41:43 | INFO    | [step4b] N=1,085  anchors=129
+2026-08-19 07:41:43 | INFO    | --- why cell07 failed: PBE vs HSE collinearity ---
+2026-08-19 07:41:43 | INFO    |   pearson r(PBE, HSE)      = 0.9774
+2026-08-19 07:41:43 | INFO    |   HSE ~ +0.571 + 1.210*PBE   R^2 = 0.9552   residual sd = 0.331 eV
+2026-08-19 07:41:43 | INFO    |   R^2 near 1 means HSE carries almost no information independent of PBE. Treating them as two independent measurements of a latent gap is therefore unidentified, which is what produced the ridge, the 529 divergences and the near-identical anchored/unanchored posterior widths.
+2026-08-19 07:41:43 | INFO    | --- fitting calibration on the anchors ---
+2026-08-19 07:42:20 | INFO    |   sampled in 37 s
+2026-08-19 07:42:21 | INFO    |            mean      sd  hdi_3%  hdi_97%  mcse_mean  mcse_sd   ess_bulk   ess_tail   r_hat
+2026-08-19 07:42:21 | INFO    |   a      0.0720  0.0561 -0.0368   0.1752     0.0011   0.0007  2675.4425  3501.5391  1.0006
+2026-08-19 07:42:21 | INFO    |   b1     0.3126  0.1259  0.0953   0.5721     0.0027   0.0019  2235.7444  2790.2193  1.0020
+2026-08-19 07:42:21 | INFO    |   b2     1.0665  0.1041  0.8612   1.2549     0.0022   0.0016  2167.3415  2699.1563  1.0021
+2026-08-19 07:42:21 | INFO    |   sigma  0.2626  0.0167  0.2319   0.2938     0.0003   0.0002  3540.1130  3507.4450  1.0001
+2026-08-19 07:42:21 | INFO    | --- convergence ---
+2026-08-19 07:42:21 | INFO    |   max r_hat=1.0021 (<1.01)   min ess_bulk=2167 (>400)
+2026-08-19 07:42:21 | INFO    |   PASS
+2026-08-19 07:42:22 | INFO    |   E_gw ~ +0.072 + 0.313*PBE + 1.066*HSE   residual sigma = 0.263 eV
+2026-08-19 07:42:22 | INFO    |   For reference, Hegde et al. report ~0.21 eV cross-database gap disagreement in bulk databases.
+2026-08-19 07:42:22 | INFO    |   residual sd, HSE only : 0.266 eV
+2026-08-19 07:42:22 | INFO    |   residual sd, PBE + HSE: 0.261 eV
+2026-08-19 07:42:22 | INFO    | --- 10-fold CV coverage of the predictive intervals ---
+2026-08-19 07:46:48 | INFO    |   nominal   50%  empirical  51.2%  (OK)
+2026-08-19 07:46:48 | INFO    |   nominal   80%  empirical  85.3%  (OK)
+2026-08-19 07:46:48 | INFO    |   nominal   90%  empirical  90.7%  (OK)
+2026-08-19 07:46:48 | INFO    |   nominal   95%  empirical  93.8%  (OK)
+2026-08-19 07:46:49 | INFO    |   Intervals within ~8 points of nominal are usable. Systematic under-coverage means the propagated uncertainty is too narrow and every rank-stability result would be optimistic.
+2026-08-19 07:46:50 | INFO    | [step4b] saved /content/drive/MyDrive/TJEECC/data/processed/gap_posterior.npy shape=(1085, 1000)
+2026-08-19 07:46:50 | INFO    |   relative predictive width: median=9.3%  p90=18.6%
+2026-08-19 07:46:50 | INFO    |   absolute predictive sd   : median=0.267 eV
+2026-08-19 07:46:50 | INFO    |   This width is now dominated by the calibration residual sigma, which is the honest statement: given PBE and HSE, the true gap is uncertain to about that much, as measured on 129 G0W0 anchors.
+2026-08-19 07:46:50 | INFO    | --- physics sanity ---
+2026-08-19 07:46:50 | INFO    |   PBE=1.0 eV -> HSE~1.78 -> calibrated true gap 2.28 eV   (PBE underestimates by 56%)
+2026-08-19 07:46:50 | INFO    |   PBE=2.0 eV -> HSE~2.99 -> calibrated true gap 3.89 eV   (PBE underestimates by 49%)
+2026-08-19 07:46:50 | INFO    |   PBE=3.0 eV -> HSE~4.20 -> calibrated true gap 5.49 eV   (PBE underestimates by 45%)
+2026-08-19 07:46:50 | INFO    | [step4b] DONE
+
+2026-08-19 07:47:54 | INFO    | [cell9] N=1,085  anchors=129  non-anchors=956
+2026-08-19 07:47:54 | INFO    | --- distribution comparison: anchors vs non-anchors ---
+2026-08-19 07:47:54 | INFO    |   PBE gap      anchors: median=1.141 [0.59, 3.37]   others: median=1.410 [0.50, 3.84]
+2026-08-19 07:47:54 | INFO    |                KS=0.191  p=4.22e-04  DIFFERENT
+2026-08-19 07:47:54 | INFO    |   HSE gap      anchors: median=1.681 [1.09, 4.45]   others: median=2.342 [1.12, 5.15]
+2026-08-19 07:47:54 | INFO    |                KS=0.270  p=8.35e-08  DIFFERENT
+2026-08-19 07:47:54 | INFO    |   m_dos CBM    anchors: median=0.582 [0.19, 1.77]   others: median=0.767 [0.24, 2.45]
+2026-08-19 07:47:54 | INFO    |                KS=0.146  p=1.38e-02  compatible
+2026-08-19 07:47:54 | INFO    |   thickness    anchors: median=3.229 [2.44, 3.83]   others: median=4.438 [3.01, 7.96]
+2026-08-19 07:47:54 | INFO    |                KS=0.543  p=1.25e-31  DIFFERENT
+2026-08-19 07:47:54 | INFO    | --- extrapolation check in (PBE, HSE) space ---
+2026-08-19 07:47:54 | INFO    |   anchor cloud 95th-pct Mahalanobis distance = 3.10
+2026-08-19 07:47:54 | INFO    |   non-anchor materials beyond it             = 12.9%
+2026-08-19 07:47:54 | INFO    |   max non-anchor distance                    = 9.70
+2026-08-19 07:47:54 | INFO    |   anchor PBE range [0.30, 5.94]  HSE range [0.60, 7.44]
+2026-08-19 07:47:54 | INFO    |   materials inside the anchor box: 1,065 / 1,085 (98.2%)
+2026-08-19 07:47:54 | INFO    | --- predicted vs literature G0W0 (eV) ---
+2026-08-19 07:47:54 | INFO    |   mat        PBE    HSE  C2DB GW    pred    +/-  lit GW  pred-lit
+2026-08-19 07:47:54 | INFO    |   MoS2      1.58   2.09     2.53    2.80   0.26    2.82     -0.02
+2026-08-19 07:47:54 | INFO    |   WS2       1.53   2.05     2.53    2.75   0.27    2.88     -0.13
+2026-08-19 07:47:54 | INFO    |   WSe2      1.24   1.73     2.10    2.29   0.27    2.34     -0.05
+2026-08-19 07:47:54 | INFO    |   MoSe2     1.32   1.80     2.12    2.41   0.25    2.41     +0.00
+2026-08-19 07:47:54 | INFO    |   MoTe2     0.93   1.37     1.56    1.81   0.26    1.77     +0.04
+2026-08-19 07:47:54 | INFO    |   BN        4.67   5.68     7.12    7.58   0.28    7.43     +0.15
+2026-08-19 07:47:54 | INFO    |   P         0.90   1.51     2.03    1.95   0.28    2.00     -0.05
+2026-08-19 07:47:54 | INFO    |   mean signed error = -0.01 eV   mean |error| = 0.06 eV   (calibration residual sigma is 0.26 eV)
+2026-08-19 07:47:54 | INFO    |   No large systematic bias. The map is usable on the full set.
+2026-08-19 07:47:54 | INFO    | --- verdict ---
+2026-08-19 07:47:54 | INFO    |   The anchors are NOT a random sample of the working set. The 10-fold coverage result is valid for interpolation and must be described that way in the paper. State plainly that G0W0 availability in C2DB is not random and that predictions outside the anchor region carry unvalidated uncertainty.
+2026-08-19 07:47:56 | INFO    | [cell9] saved /content/drive/MyDrive/TJEECC/data/processed/step4_anchor_representativeness.csv
+2026-08-19 07:47:56 | INFO    | [cell9] DONE
+

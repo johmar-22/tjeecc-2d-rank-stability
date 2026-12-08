@@ -1,0 +1,36 @@
+{
+  "source": "Ha & Giustino, npj Comput Mater 10, 229 (2024), aiBTE, SOC, 300 K",
+  "definition": "ln A = ln(mu_e * m_d * m_c), source masses (Suppl. Table 2)",
+  "electrons": {
+    "n": 14,
+    "plain_sd": 1.2505027226225611,
+    "robust_sd": 1.8950898970349186,
+    "min": 0.1289603362465087,
+    "max": 3.707614968129564
+  },
+  "holes": {
+    "n": 14,
+    "plain_sd": 1.7482266791475007,
+    "robust_sd": 1.880527538144886,
+    "min": 0.1500350794935714,
+    "max": 6.13524774339313
+  },
+  "primary": "plain_sd",
+  "materials": [
+    "MoS2",
+    "Sb",
+    "SiH",
+    "Tl2O",
+    "Bi2TeSe2",
+    "GeSe",
+    "SnTe",
+    "ZrSe2",
+    "HfSe2",
+    "TiNCl",
+    "TiNBr",
+    "WS2",
+    "WTe2",
+    "Bi"
+  ],
+  "caveat": "14 materials selected by the source (Emin pre-screen for high mobility, plus closely related compounds); not a random sample of C2DB. h-Bi hole mobility is read from Fig. 18 (not tabulated) and its ring-shaped valence band makes A_h ill-defined"
+}

@@ -19,9 +19,11 @@ Usage
   python run_all.py --figures              regenerate all figures only
 
 Stages 1 and 2 need the raw C2DB snapshot, which is NOT redistributed here
-(see download_data.py). Everything from stage 3 onward runs from the derived
-tables committed in data/processed/, so a reviewer can reproduce every number
-and figure in the paper without obtaining C2DB.
+(see download_data.py). Stages 3 to 5 read data/processed/c2db_enriched.parquet,
+which stage 2 writes; it is not committed because it holds the C2DB records.
+Stage 6 reads the JARVIS-2D file that stage 4 downloads. Stages 7 to 18 run
+from the derived tables committed in data/processed/ (stages 7 and 8 also
+need jax and numpyro).
 
 Environment variables
 ---------------------
@@ -48,9 +50,9 @@ SRC = REPO / "src"
 STAGES = [
     (1,  "cell01_extract_tarball",                 "step01_ingest_c2db",       "raw"),
     (2,  "cell02_ingest_and_harvest",              "step01_ingest_c2db",       "raw"),
-    (3,  "cell03_diagnose_parabolicity",           "step02_parabolicity",      "-"),
-    (4,  "cell04_jarvis_match",                    "step03_jarvis_match",      "net"),
-    (5,  "cell05_fix_formula_and_uncertainty_scales", "step03_jarvis_match",   "-"),
+    (3,  "cell03_diagnose_parabolicity",           "step02_parabolicity",      "raw"),
+    (4,  "cell04_jarvis_match",                    "step03_jarvis_match",      "raw"),
+    (5,  "cell05_fix_formula_and_uncertainty_scales", "step03_jarvis_match",   "raw"),
     (6,  "cell06_diagnose_jarvis_scales",          "step03_jarvis_match",      "-"),
     (7,  "cell07_step4_hierarchical_gap",          "step04_gap_hierarchical",  "mcmc"),
     (8,  "cell08_step4b_gap_calibration",          "step04b_gap_calibration",  "mcmc"),
@@ -72,7 +74,7 @@ BY_NUM = {n: (stem, nb, tag) for n, stem, nb, tag in STAGES}
 
 def print_table() -> None:
     legend = {
-        "raw":  "needs raw C2DB in data/raw/ (see download_data.py)",
+        "raw":  "needs raw C2DB in data/raw/, directly or through stage 2 (see download_data.py)",
         "net":  "downloads JARVIS-2D once (~8 MB), then cached",
         "mcmc": "needs jax + numpyro",
         "-":    "runs from committed derived tables",

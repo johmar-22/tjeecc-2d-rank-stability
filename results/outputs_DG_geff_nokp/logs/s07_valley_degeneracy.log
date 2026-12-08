@@ -1,0 +1,45 @@
+2026-12-03 09:58:09 | ==============================================================================
+2026-12-03 09:58:09 | s07_valley_degeneracy  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff_nokp  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=kp
+2026-12-03 09:58:09 | ---- materials with HSE g_eff > 6 (flat multi-band edges; capped at 6 in the primary model) (21 rows) ----
+2026-12-03 09:58:09 |           uid    comp_key  g_eff_e  g_eff_h
+2026-12-03 09:58:09 |       2YCl3-1      Cl3-Y1    6.054     5.79
+2026-12-03 09:58:09 |      2ScCl3-1     Cl3-Sc1    13.46    2.137
+2026-12-03 09:58:09 |      2ScBr3-1     Br3-Sc1    15.15    1.005
+2026-12-03 09:58:09 |      1HfCl2-1     Cl2-Hf1    6.179    1.133
+2026-12-03 09:58:09 |     1BrClZr-1 Br1-Cl1-Zr1    9.131    1.096
+2026-12-03 09:58:09 |      1ZrBr2-1     Br2-Zr1    8.225    1.049
+2026-12-03 09:58:09 |       1OSeW-1   O1-Se1-W1    7.475        1
+2026-12-03 09:58:09 |      1ClITi-1  Cl1-I1-Ti1    8.506    1.071
+2026-12-03 09:58:09 |      1BrHfI-1  Br1-Hf1-I1    6.255    1.002
+2026-12-03 09:58:09 |       1HfI2-1      Hf1-I2    6.413        1
+2026-12-03 09:58:09 |       1STeW-1   S1-Te1-W1    6.445    3.622
+2026-12-03 09:58:09 |      1PtSe2-1     Pt1-Se2    6.006        1
+2026-12-03 09:58:09 |       1PtS2-1      Pt1-S2    6.022    16.57
+2026-12-03 09:58:09 |      1PtTe2-1     Pt1-Te2    9.342        1
+2026-12-03 09:58:09 |      1PdSe2-1     Pd1-Se2    6.005        1
+2026-12-03 09:58:09 |       1NiS2-1      Ni1-S2    6.452    1.037
+2026-12-03 09:58:09 |       2BrPt-1     Br1-Pt1    6.071    3.986
+2026-12-03 09:58:09 |     2GaSiTe-1 Ga1-Si1-Te1    6.035    6.261
+2026-12-03 09:58:09 |       1PdS2-2      Pd1-S2     6.01    1.033
+2026-12-03 09:58:09 |       2IrI3-1      I3-Ir1    7.632        6
+2026-12-03 09:58:09 |      1RuBr2-1     Br2-Ru1    6.034    6.014
+2026-12-03 09:58:09 | [WARN] 70 materials have g_eff > 6 (a band count, not a valley count); capped at 6, and capped at 4 as a sensitivity
+2026-12-03 09:59:31 |   primary: g_eff + sampled fallback    tau(central vs g2)=0.889 top10 4/10 top30 8/30 res95=22.8% top10 ret 67.3%
+2026-12-03 10:00:13 |   g_eff, fallback fixed at 1           tau(central vs g2)=0.888 top10 4/10 top30 9/30 res95=24.6% top10 ret 70.3%
+2026-12-03 10:00:55 |   g_eff, fallback fixed at 2           tau(central vs g2)=0.889 top10 4/10 top30 7/30 res95=21.8% top10 ret 67.6%
+2026-12-03 10:01:38 |   g_eff, fallback fixed at 3           tau(central vs g2)=0.888 top10 4/10 top30 7/30 res95=20.2% top10 ret 69.1%
+2026-12-03 10:02:21 |   g_eff capped at 4                    tau(central vs g2)=0.891 top10 4/10 top30 8/30 res95=22.8% top10 ret 66.8%
+2026-12-03 10:02:21 | ---- ranking impact of the valley model (gate DG, feasible rule) (6 rows) ----
+2026-12-03 10:02:21 |                               variant  tau_central_vs_g2  top10_overlap  top30_overlap  n_feasible  kendall_tau  resolved_0.95_pct  top10_retention_pct  entropy_median_top30
+2026-12-03 10:02:21 |           g_v = 2 for all (submitted)                  1             10             30         730       0.7889              19.54                69.79                0.5335
+2026-12-03 10:02:21 |     primary: g_eff + sampled fallback             0.8895              4              8         730       0.7887              22.76                 67.3                 0.589
+2026-12-03 10:02:21 |            g_eff, fallback fixed at 1             0.8883              4              9         730       0.7902               24.6                70.28                0.5518
+2026-12-03 10:02:21 |            g_eff, fallback fixed at 2             0.8888              4              7         730       0.7918              21.84                67.61                0.5608
+2026-12-03 10:02:21 |            g_eff, fallback fixed at 3              0.888              4              7         730       0.7915              20.23                69.09                0.5605
+2026-12-03 10:02:21 |                     g_eff capped at 4             0.8913              4              8         730       0.7888              22.76                66.77                0.5917
+2026-12-03 10:02:21 | [WARN] primary valley model vs g_v = 2: top-10 overlap 4/10, tau 0.889; a constant g_v = 2 is not neutral for the shortlist
+2026-12-03 10:02:21 | [PASS] primary model, feasible tau: s07 0.789 (1000 draws) vs s01 0.789 (independent draws, |diff| = 0.000 < 0.02)
+2026-12-03 10:02:21 | [WARN] primary top 10 vs fallback fixed at 1 / 2 / 3: overlap 10 / 8 / 7 of 10; 0 of the primary top 10 use the electron fallback
+2026-12-03 10:02:21 | fallback brackets (38 electron / 40 hole fallback values fixed at 1, 2, 3): top-10 overlap with g2 4 to 4, resolved(0.95) 20.2 to 24.6%
+2026-12-03 10:02:21 | s07 status summary: [PASS] 1  [WARN] 3  [FAIL] 0
+2026-12-03 10:02:21 | s07 DONE

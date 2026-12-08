@@ -30,7 +30,7 @@ HBAR = sc.hbar
 M0   = sc.electron_mass
 EPS0 = sc.epsilon_0
 
-# --- technology corner (Table 9 of the paper) --------------------------------
+# --- technology corner (Table 2 of the paper) --------------------------------
 TECH = dict(
     L_g      = 12e-9,     # gate length, m
     EOT      = 0.6e-9,    # equivalent oxide thickness, m

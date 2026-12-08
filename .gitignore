@@ -34,8 +34,12 @@ Thumbs.db
 *.fls
 *.fdb_latexmk
 !logs/*.log
+!results/*/logs/*.log
 
-# Regenerable figure rasters. Only the PDFs are committed (Elektrik accepts
-# PDF only); run  python run_all.py --figures  to rebuild TIFF/PNG.
-figures/*.tiff
-figures/*.png
+# Figures of the original pipeline (python run_all.py --figures); the publication
+# figures of the paper are in results/outputs_DG_geff_nokp/figures_pub/.
+figures/
+
+# Working figures and scratch files written by the revision stages
+results/*/figures/
+scratch_r1/

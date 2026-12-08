@@ -1,0 +1,38 @@
+2026-12-03 10:54:39 | ==============================================================================
+2026-12-03 10:54:39 | s14_publication_figures  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=all
+2026-12-03 10:54:39 | colour roles under simulated colour-vision deficiency, pairs with delta E < 10: deutan alternative/second_alternative (9.6) (such pairs always also differ in line style and marker)
+2026-12-03 10:54:39 | [PASS] figure font resolves to 'LiberationSans-Regular' (JCE asks for Helvetica or Arial; Liberation Sans is metrically identical to Arial; on Colab: !apt-get -qq install fonts-liberation, then restart the runtime)
+2026-12-03 10:54:42 |   figure -> Fig3 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:42 | [PASS] Fig3: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:54:42 |     legend at {'loc': 'upper right'}
+2026-12-03 10:54:44 |   figure -> Fig4 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:44 | [PASS] Fig4: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:54:45 |     legend at {'loc': 'upper left'}
+2026-12-03 10:54:48 |   figure -> Fig5 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:48 | [PASS] Fig5: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:54:51 |   figure -> Fig6 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:51 | [PASS] Fig6: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:54:53 |   figure -> Fig7 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:53 | [PASS] Fig7: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:54:53 |     legend at {'loc': 'upper left'}
+2026-12-03 10:54:56 |   figure -> FigS1 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:56 | [PASS] FigS1: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:54:58 |   figure -> FigS2 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:54:58 | [PASS] FigS2: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:55:02 |   figure -> FigS3 (eps, pdf, png; bitmap 1200 dpi), 0 issues
+2026-12-03 10:55:02 | [PASS] FigS3: artwork rules and overlap gate passed (0 issues)
+2026-12-03 10:55:02 | captions -> figures_pub/figure_captions.txt (8 figures); manifest -> figure_manifest.txt
+2026-12-03 10:55:02 | [PASS] figure provenance: 13 input files hashed -> figures_pub/figure_provenance.csv
+2026-12-03 10:55:02 | figure plan (file, width, source tables, content):
+2026-12-03 10:55:02 |   Fig1 | double | data/processed parquets, s01_metrics.json, sigma_m_empirical.json, valley_table.csv, model_discrepancy.csv | analysis pipeline
+2026-12-03 10:55:02 |   Fig2 | double | data/processed/step4_per_material_gap.csv, step4_calibration_summary.csv | a: HSE06 and G0W0 gaps vs PBE; b: predictive SD of the calibrated gap
+2026-12-03 10:55:02 |   Fig3 | single | central_feasibility.csv, band_edge_reliability.csv | I_ON vs calibrated gap
+2026-12-03 10:55:02 |   Fig4 | double | sobol_revised_summary.csv | total-order Sobol indices of I_ON/I_OFF, both designs
+2026-12-03 10:55:02 |   Fig5 | double | dominance_feasible.csv, per_material_feasible.csv | a: dominance matrix; b: rank entropy
+2026-12-03 10:55:02 |   Fig6 | double | transport_regime_revised.csv | spread and Kendall tau vs ballisticity per sigma_A
+2026-12-03 10:55:02 |   Fig7 | single | model_discrepancy.csv | rank metrics vs model discrepancy sigma_delta
+2026-12-03 10:55:02 |   FigS1 | double | sigma_sweep.csv, mass_correlation_sweep.csv, sigma_m_empirical.json | rank metrics vs sigma_ln m; common vs material-specific mass error
+2026-12-03 10:55:02 |   FigS2 | double | valley_ranking_impact.csv | rank metrics under the valley-model variants
+2026-12-03 10:55:02 |   FigS3 | double | table3_revised_draft.csv | validation: I_ON ratio and SS against published devices
+2026-12-03 10:55:02 | s14 status summary: [PASS] 10  [WARN] 0  [FAIL] 0
+2026-12-03 10:55:02 | s14 DONE

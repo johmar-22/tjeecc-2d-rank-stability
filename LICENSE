@@ -20,5 +20,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NOTE: this MIT licence covers the CODE only. The derived data under
-data/processed/, figures/ and logs/ is licensed CC BY 4.0 - see LICENSE-DATA.
+NOTE: this MIT licence covers the CODE only. The data under data/processed/,
+data_inputs/, results/ and logs/ is licensed CC BY 4.0 - see LICENSE-DATA.

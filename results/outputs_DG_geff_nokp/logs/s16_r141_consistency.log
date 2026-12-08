@@ -1,0 +1,29 @@
+2026-12-03 12:35:21 | ==============================================================================
+2026-12-03 12:35:21 | s16_r141_consistency  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r141/outputs_DG_geff_nokp  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=kp
+2026-12-03 12:35:21 | reference (r1.4.0): /content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff_nokp/tables
+2026-12-03 12:35:21 | [PASS] rank_stability_summary.csv unchanged by r1.4.1 (max relative difference 0.0e+00)
+2026-12-03 12:35:21 | [PASS] per_material_feasible.csv unchanged by r1.4.1 (max relative difference 0.0e+00)
+2026-12-03 12:35:21 | [PASS] per_material_submitted.csv unchanged by r1.4.1 (max relative difference 0.0e+00)
+2026-12-03 12:35:21 | [PASS] table4_revised.csv unchanged by r1.4.1 (max relative difference 0.0e+00)
+2026-12-03 12:35:21 | [PASS] dominance_feasible.csv unchanged by r1.4.1 (max relative difference 0.0e+00)
+2026-12-03 12:35:21 | [PASS] central_feasibility.csv unchanged by r1.4.1 (max relative difference 0.0e+00, census column excluded)
+2026-12-03 12:35:21 | [PASS] central_feasibility.csv carries the s15 census (s01 read it through load_inputs)
+2026-12-03 12:35:21 | CENSUS (manuscript Section 5.1): 62 of 751 gap sensitive; gaps 0.38 to 1.41 eV, median 1.18 eV; others median 2.90 eV
+2026-12-03 12:35:21 |    screening-stage census on the same materials: 70; gaps 0.38 to 1.44 eV, median 1.20; others median 2.94
+2026-12-03 12:35:21 | ---- Sobol total-order indices (median over the representatives), r1.4.0 vs r1.4.1 (8 rows) ----
+2026-12-03 12:35:21 |            regime     design      fom         param  ST_r140  ST_r141  conf_r141  n_r141  influential_r141
+2026-12-03 12:35:21 |         saturated  submitted   on_off      m_cond_e    0.943    0.940      0.056      20              True
+2026-12-03 12:35:21 |         saturated  submitted   on_off       m_dos_e    0.052    0.057      0.005      20              True
+2026-12-03 12:35:21 |         saturated consistent   on_off mass (shared)    0.999    1.000      0.061      20              True
+2026-12-03 12:35:21 |         saturated consistent   on_off           eps    0.000    0.000      0.000      20             False
+2026-12-03 12:35:21 |     gap-sensitive  submitted   on_off            Eg    0.996    0.998      0.052      20              True
+2026-12-03 12:35:21 |     gap-sensitive consistent   on_off            Eg    0.996    0.997      0.058      20              True
+2026-12-03 12:35:21 |     gap-sensitive consistent   on_off mass (shared)    0.004    0.003      0.000      20             False
+2026-12-03 12:35:21 |     gap-sensitive consistent feasible            Eg    1.001    1.000      0.056      20              True
+2026-12-03 12:35:21 | [PASS] regime split holds with the r1.4.1 census: gap dominates on/off in the gap-sensitive regime (both designs), the shared mass in the saturated regime
+2026-12-03 12:35:21 | [PASS] figure_captions.txt uses 'feasibility rule' only
+2026-12-03 12:35:21 | [PASS] s14 source: Fig. 3 legend reads 'top 30, feasibility rule'
+2026-12-03 12:35:21 | [PASS] Fig3.png regenerated in figures_pub
+2026-12-03 12:35:21 | [PASS] Fig4.png regenerated in figures_pub
+2026-12-03 12:35:21 | s16_r141_consistency status summary: [PASS] 12  [WARN] 0  [FAIL] 0
+2026-12-03 12:35:21 | s16_r141_consistency DONE

@@ -1,0 +1,94 @@
+2026-12-03 10:52:31 | ==============================================================================
+2026-12-03 10:52:31 | s08_fullband_benchmark  started  ROOT=/content/drive/MyDrive/TJEECC  OUT=/content/drive/MyDrive/TJEECC/revision_jce_r1/r140/outputs_DG_geff  QUICK=False  GATE=DG  VALLEY=g_eff  BANDEDGE=all
+2026-12-03 10:52:31 | fullband_reference.csv: 35 rows, 22 usable; skipped (no same-polymorph C2DB entry): Ag2N6, As2, As8Ge4, C2N4Pb2, Ge2S2, O6Sb4
+2026-12-03 10:52:31 | [PASS] reference transport: ['quasi-ballistic: OMEN NEGF with a fictitious electron-phonon scattering model that removes negative differential resistance (Methods); not real e-ph scattering']
+2026-12-03 10:52:31 | [PASS] all 9 reference uids are in the 754-material set
+2026-12-03 10:52:31 | [PASS] model meets the I_OFF target for every reference row (0 infeasible)
+2026-12-03 10:52:31 | ---- model vs Klinkert 2020, harmonic m_c, valley model g_eff, each row at its own gate geometry (22 rows) ----
+2026-12-03 10:52:31 |      formula      uid carrier gate   g_v            g_v_source  I_ON_ref  I_ON_model  SS_ref  SS_model  ln_ratio corner   residual
+2026-12-03 10:52:31 |          As4    4As-1       n   SG     1       fallback median      4440        2711    68.4     70.86   -0.4932   n-SG   -0.08178
+2026-12-03 10:52:31 |          As4    4As-1       p   SG 1.357       fallback median      5180        3981    73.8     70.86   -0.2632   p-SG     -0.118
+2026-12-03 10:52:31 |       Ge2Se2  2GeSe-1       n   SG 1.546       fallback median      3400        3746    69.1      71.7   0.09695   n-SG     0.5084
+2026-12-03 10:52:31 |       Ge2Se2  2GeSe-1       p   SG 2.371       fallback median      4380        3788      68      71.7   -0.1452   p-SG          0
+2026-12-03 10:52:31 |         HfS2  1HfS2-1       n   SG     3                   HSE      3270        2167    69.1     69.97   -0.4114   n-SG          0
+2026-12-03 10:52:31 |         HfS2  1HfS2-1       p   SG 1.003                   HSE      3590        2950    68.8     69.97   -0.1963   p-SG   -0.05107
+2026-12-03 10:52:31 |           P4     4P-1       n   SG     1       fallback median      5010        3320    69.5     70.27   -0.4114   n-SG -7.802e-06
+2026-12-03 10:52:31 |           P4     4P-1       p   SG 1.357       fallback median      5360        2814    70.4     70.27   -0.6443   p-SG    -0.4991
+2026-12-03 10:52:31 |          Sb2    2Sb-1       n   SG     6 override (documented)      5110        4827    67.5     70.24  -0.05698   n-SG     0.3545
+2026-12-03 10:52:31 |          Sb2    2Sb-1       p   SG     1 override (documented)      3800        3739    70.1     70.24   -0.0162   p-SG      0.129
+2026-12-03 10:52:31 |        Si2H2   2HSi-1       n   SG     3       fallback median      4460        2897    69.5     69.88   -0.4314   n-SG   -0.01993
+2026-12-03 10:52:31 |        Si2H2   2HSi-1       p   SG 1.002       fallback median      3200        3203    69.5     69.88 0.0009742   p-SG     0.1462
+2026-12-03 10:52:31 |     Ti2Br2N2 2BrNTi-1       n   SG     2                   HSE      3490        3230    71.6     70.53  -0.07738   n-SG     0.3341
+2026-12-03 10:52:31 |     Ti2Br2N2 2BrNTi-1       p   SG     2                   HSE      3250        3575    75.8     70.53   0.09519   p-SG     0.2404
+2026-12-03 10:52:31 |     Ti2N2Cl2 2ClNTi-1       n   SG     2                   HSE      3440        3323    69.9      70.3  -0.03469   n-SG     0.3768
+2026-12-03 10:52:31 |     Ti2N2Cl2 2ClNTi-1       p   SG     2                   HSE      3480        3617    70.4      70.3   0.03859   p-SG     0.1838
+2026-12-03 10:52:31 |         ZrS2  1ZrS2-1       n   SG     3                   HSE      3240        1999    66.4     70.05    -0.483   n-SG   -0.07155
+2026-12-03 10:52:31 |         ZrS2  1ZrS2-1       p   SG 1.039                   HSE      3370        2847    68.5     70.05   -0.1686   p-SG   -0.02336
+2026-12-03 10:52:31 |          As4    4As-1       n   DG     1       fallback median      9150        5746    61.8     64.77   -0.4652   n-DG   -0.05944
+2026-12-03 10:52:31 |          As4    4As-1       p   DG 1.357       fallback median 1.022e+04        7334    64.7     64.77   -0.3318   p-DG     0.1077
+2026-12-03 10:52:31 |           P4     4P-1       n   DG     1       fallback median      9510        6727    62.7     64.72   -0.3463   n-DG    0.05944
+2026-12-03 10:52:31 |           P4     4P-1       p   DG 1.357       fallback median 1.085e+04        6278    63.2     64.72   -0.5471   p-DG    -0.1077
+2026-12-03 10:52:31 | ---- model vs Klinkert 2020, best-direction m_c (22 rows) ----
+2026-12-03 10:52:31 |      formula carrier gate  I_ON_ref  I_ON_model  ln_ratio  residual
+2026-12-03 10:52:31 |          As4       n   SG      4440        3450   -0.2524   -0.1235
+2026-12-03 10:52:31 |          As4       p   SG      5180        4871  -0.06146         0
+2026-12-03 10:52:31 |       Ge2Se2       n   SG      3400        4145    0.1982     0.327
+2026-12-03 10:52:31 |       Ge2Se2       p   SG      4380        4023  -0.08491  -0.02345
+2026-12-03 10:52:31 |         HfS2       n   SG      3270        2852   -0.1366 -0.007794
+2026-12-03 10:52:31 |         HfS2       p   SG      3590        2959   -0.1932   -0.1317
+2026-12-03 10:52:31 |           P4       n   SG      5010        4338   -0.1441  -0.01528
+2026-12-03 10:52:31 |           P4       p   SG      5360        3833   -0.3353   -0.2738
+2026-12-03 10:52:31 |          Sb2       n   SG      5110        6236    0.1992     0.328
+2026-12-03 10:52:31 |          Sb2       p   SG      3800        3780 -0.005401   0.05606
+2026-12-03 10:52:31 |        Si2H2       n   SG      4460        3921   -0.1288         0
+2026-12-03 10:52:31 |        Si2H2       p   SG      3200        3204  0.001111   0.06257
+2026-12-03 10:52:31 |     Ti2Br2N2       n   SG      3490        3614   0.03478    0.1636
+2026-12-03 10:52:31 |     Ti2Br2N2       p   SG      3250        4178    0.2512    0.3127
+2026-12-03 10:52:31 |     Ti2N2Cl2       n   SG      3440        3877    0.1196    0.2485
+2026-12-03 10:52:31 |     Ti2N2Cl2       p   SG      3480        4076    0.1581    0.2195
+2026-12-03 10:52:31 |         ZrS2       n   SG      3240        2590    -0.224  -0.09518
+2026-12-03 10:52:31 |         ZrS2       p   SG      3370        2860   -0.1642   -0.1027
+2026-12-03 10:52:31 |          As4       n   DG      9150        7328    -0.222  -0.07293
+2026-12-03 10:52:31 |          As4       p   DG 1.022e+04        8997   -0.1275   0.05509
+2026-12-03 10:52:31 |           P4       n   DG      9510        8813  -0.07612   0.07293
+2026-12-03 10:52:31 |           P4       p   DG 1.085e+04        8555   -0.2376  -0.05509
+2026-12-03 10:52:31 | ---- per corner: common factor (model/reference), spreads, Kendall tau (n >= 5 only) (12 rows) ----
+2026-12-03 10:52:31 |                  mass corner  n  common_factor  sd_ln_IONref  sd_ln_IONmodel  kendall_tau  tau_p_value
+2026-12-03 10:52:31 |              best-dir   n-DG  2         0.8615       0.02729          0.1304          NaN          NaN
+2026-12-03 10:52:31 |              best-dir   n-SG  9         0.8791         0.188          0.2532       0.6111      0.02474
+2026-12-03 10:52:31 |              best-dir   p-DG  2         0.8331        0.0423         0.03561          NaN          NaN
+2026-12-03 10:52:31 |              best-dir   p-SG  9         0.9404        0.1966          0.1752       0.2222       0.4767
+2026-12-03 10:52:31 |              harmonic   n-DG  2         0.6665       0.02729          0.1113          NaN          NaN
+2026-12-03 10:52:31 |              harmonic   n-SG  9         0.6627         0.188          0.2698       0.3889       0.1802
+2026-12-03 10:52:31 |              harmonic   p-DG  2         0.6444        0.0423            0.11          NaN          NaN
+2026-12-03 10:52:31 |              harmonic   p-SG  9         0.8648        0.1966          0.1332       0.2778       0.3585
+2026-12-03 10:52:31 |     harmonic, g_v = 2   n-DG  2         0.6701       0.02729          0.1409          NaN          NaN
+2026-12-03 10:52:31 |     harmonic, g_v = 2   n-SG  9         0.6934         0.188          0.2726       0.3333       0.2595
+2026-12-03 10:52:31 |     harmonic, g_v = 2   p-DG  2         0.6614        0.0423          0.2174          NaN          NaN
+2026-12-03 10:52:31 |     harmonic, g_v = 2   p-SG  9         0.8668        0.1966          0.1776       0.1667       0.6122
+2026-12-03 10:52:31 | harmonic : material-specific sigma_delta robust 0.183, plain 0.235 (n = 18, SG n+p, corner medians removed); between-material SD of ln I_ON(ref) 0.188
+2026-12-03 10:52:31 | best-dir : material-specific sigma_delta robust 0.168, plain 0.177 (n = 18, SG n+p, corner medians removed); between-material SD of ln I_ON(ref) 0.188
+2026-12-03 10:52:31 | harmonic, g_v = 2: material-specific sigma_delta robust 0.237, plain 0.249 (n = 18, SG n+p, corner medians removed); between-material SD of ln I_ON(ref) 0.188
+2026-12-03 10:52:31 | [PASS] valley model g_eff vs g_v = 2 against full-band NEGF: sigma_delta 0.235 vs 0.249 (lower is closer to Klinkert); 8 of the 18 SG rows behind sigma_delta use the fallback median, so this comparison tests the fallback as much as the HSE g_eff
+2026-12-03 10:52:31 | sigma_delta passed to s09 = 0.235 (bootstrap 90% CI 0.161 to 0.307, n = 18 residuals from 9 materials)
+2026-12-03 10:52:31 | [WARN] material-specific model error (0.23) vs between-material spread of the reference I_ON (0.19): the model error is LARGER than the differences it is asked to rank
+2026-12-03 10:52:31 | [WARN] range restriction: every Klinkert reference lies between 3.2 and 5.4 mA/um (SG); these are pre-selected top performers, so tau here is attenuated and sigma_delta is estimated on a narrow, favourable subset
+2026-12-03 10:52:31 | [WARN] corner n-SG: model ordering vs Klinkert, tau = 0.39, p = 0.18 (n = 9); NOT distinguishable from no ordering at n = 9
+2026-12-03 10:52:31 | [WARN] corner p-SG: model ordering vs Klinkert, tau = 0.28, p = 0.36 (n = 9); NOT distinguishable from no ordering at n = 9
+2026-12-03 10:52:31 | ---- DG/SG on-current ratio: Klinkert vs model (model run with gate = SG and gate = DG) (12 rows) ----
+2026-12-03 10:52:31 |     formula carrier              mass  ref_DG_over_SG  model_DG_over_SG
+2026-12-03 10:52:31 |         As4       n          best-dir           2.061             2.124
+2026-12-03 10:52:31 |         As4       n          harmonic           2.061             2.119
+2026-12-03 10:52:31 |         As4       n harmonic, g_v = 2           2.061             2.246
+2026-12-03 10:52:31 |         As4       p          best-dir           1.973             1.847
+2026-12-03 10:52:31 |         As4       p          harmonic           1.973             1.842
+2026-12-03 10:52:31 |         As4       p harmonic, g_v = 2           1.973             2.004
+2026-12-03 10:52:31 |          P4       n          best-dir           1.898             2.032
+2026-12-03 10:52:31 |          P4       n          harmonic           1.898             2.026
+2026-12-03 10:52:31 |          P4       n harmonic, g_v = 2           1.898             2.216
+2026-12-03 10:52:31 |          P4       p          best-dir           2.024             2.232
+2026-12-03 10:52:31 |          P4       p          harmonic           2.024             2.231
+2026-12-03 10:52:31 |          P4       p harmonic, g_v = 2           2.024             2.216
+2026-12-03 10:52:31 | [PASS] model DG/SG ratios 2.12, 1.84, 2.03, 2.23 lie within Klinkert's stated 1.9 to 2.3 (+-0.1): the gate option reproduces the geometry effect
+2026-12-03 10:52:31 | s08 status summary: [PASS] 5  [WARN] 4  [FAIL] 0
+2026-12-03 10:52:31 | s08 DONE
