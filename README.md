@@ -45,7 +45,7 @@ cd tjeecc-2d-rank-stability
 pip install -r requirements-revision.txt
 ```
 
-**Inspect.** Every table and figure of the revised manuscript and of Online Resource 1 is committed under
+**Inspect.** Every table and figure of the revised manuscript and of Online Resource is committed under
 `results/` (see the map below). `results/outputs_DG_geff_nokp/REVISION_RESULTS.md` collects the main
 numbers of the primary run in one report.
 
